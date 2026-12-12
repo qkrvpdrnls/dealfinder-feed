@@ -1,0 +1,51 @@
+name: Publish DealFinder feed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "offers.json"
+      - "trims.json"
+      - "validate_feed.py"
+      - ".github/workflows/publish.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out feed snapshot
+        uses: actions/checkout@v4
+
+      - name: Validate feed before publishing
+        run: python3 validate_feed.py
+
+      - name: Prepare static feed
+        run: |
+          mkdir -p _site/feed
+          cp offers.json trims.json _site/feed/
+          cat > _site/index.html <<'EOF'
+          <!doctype html><meta charset="utf-8"><title>DealFinder feed</title>
+          <p>DealFinder offer feed. Files: <a href="feed/offers.json">offers.json</a> and <a href="feed/trims.json">trims.json</a>.</p>
+          EOF
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy feed
+        id: deployment
+        uses: actions/deploy-pages@v4
