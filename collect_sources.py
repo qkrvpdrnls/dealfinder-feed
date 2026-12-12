@@ -27,15 +27,18 @@ SOURCES = [
     {
         "brand": "Toyota",
         "region": "Toyota NorCal dealer region",
-        "verifiedZips": ["94103", "94063", "95112", "94601", "94520", "94901", "94559", "94590", "95401"],
-        "url": "https://www.toyota.com/norcal/deals-incentives/",
+        "verifiedZips": ["94103"],
+        "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
     },
-    {
-        "brand": "Honda",
-        "region": "Honda Bay Area",
-        "verifiedZips": ["94103", "95112", "94590"],
-        "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94103",
-    },
+    *[
+        {
+            "brand": "Honda",
+            "region": "Honda Bay Area",
+            "verifiedZips": [zip_code],
+            "url": f"https://automobiles.honda.com/tools/current-offers?zipcode={zip_code}",
+        }
+        for zip_code in ("94103", "95112", "94590")
+    ],
 ]
 
 
