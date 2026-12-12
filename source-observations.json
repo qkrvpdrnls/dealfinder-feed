@@ -1,28 +1,20 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-12T08:32:24+00:00",
+  "collectedAt": "2026-12-12T08:34:08+00:00",
   "note": "Source observations for review only. These are not parsed offer records and are not published as app data.",
   "sources": [
     {
       "brand": "Toyota",
       "region": "Toyota NorCal dealer region",
       "verifiedZips": [
-        "94103",
-        "94063",
-        "95112",
-        "94601",
-        "94520",
-        "94901",
-        "94559",
-        "94590",
-        "95401"
+        "94103"
       ],
-      "url": "https://www.toyota.com/norcal/deals-incentives/",
-      "checkedAt": "2026-12-12T08:32:22+00:00",
+      "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
+      "checkedAt": "2026-12-12T08:34:02+00:00",
       "status": "fetched",
       "httpStatus": 200,
       "host": "www.toyota.com",
-      "contentSha256": "bdbcff398af315448a39ec49c9ef137793efdb0f7dad871ea9305a9adf141bca",
+      "contentSha256": "ee02fc119dc0b6084d56a0d72376334280205399df613eeb517c437cf376efc4",
       "visibleText": [
         "Local Toyota Finance, Lease and Other Specials | Toyota.com",
         "rct",
@@ -33,9 +25,9 @@
         "Account",
         "Account",
         "Special Offers",
-        "94087",
+        "94103",
         "Special Offers",
-        "94087",
+        "94103",
         "Featured vehicles in your area.",
         "Tundra i-FORCE MAX",
         "5 Offers available",
@@ -373,12 +365,40 @@
       "brand": "Honda",
       "region": "Honda Bay Area",
       "verifiedZips": [
-        "94103",
-        "95112",
-        "94590"
+        "94103"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94103",
-      "checkedAt": "2026-12-12T08:32:24+00:00",
+      "checkedAt": "2026-12-12T08:34:04+00:00",
+      "status": "blocked",
+      "httpStatus": 403,
+      "host": "automobiles.honda.com",
+      "contentSha256": null,
+      "visibleText": [],
+      "error": "Forbidden"
+    },
+    {
+      "brand": "Honda",
+      "region": "Honda Bay Area",
+      "verifiedZips": [
+        "95112"
+      ],
+      "url": "https://automobiles.honda.com/tools/current-offers?zipcode=95112",
+      "checkedAt": "2026-12-12T08:34:06+00:00",
+      "status": "blocked",
+      "httpStatus": 403,
+      "host": "automobiles.honda.com",
+      "contentSha256": null,
+      "visibleText": [],
+      "error": "Forbidden"
+    },
+    {
+      "brand": "Honda",
+      "region": "Honda Bay Area",
+      "verifiedZips": [
+        "94590"
+      ],
+      "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94590",
+      "checkedAt": "2026-12-12T08:34:08+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
