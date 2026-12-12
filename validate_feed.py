@@ -38,13 +38,13 @@ def valid_date(value: object, label: str, index: int) -> None:
 
 
 def main() -> None:
-    root = Path(__file__).resolve().parents[1]
+    root = Path(__file__).resolve().parent
     offers = load_array(
-        root / "data/offers.json",
+        root / "offers.json",
         {"snapshotDate", "brand", "region", "model", "offerType", "verifiedZips", "sourceUrl"},
     )
     trims = load_array(
-        root / "data/trims.json",
+        root / "trims.json",
         {"brand", "model", "trim", "snapshotDate"},
     )
     for index, offer in enumerate(offers):
