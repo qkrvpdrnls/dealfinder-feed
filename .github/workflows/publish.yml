@@ -1,17 +1,20 @@
 name: Publish DealFinder feed
 
 on:
+  schedule:
+    - cron: "17 15 * * *"
   push:
     branches: [main]
     paths:
       - "offers.json"
       - "trims.json"
       - "validate_feed.py"
+      - "collect_sources.py"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -28,6 +31,22 @@ jobs:
     steps:
       - name: Check out feed snapshot
         uses: actions/checkout@v4
+
+      - name: Collect official source observations
+        id: collect
+        continue-on-error: true
+        run: python3 collect_sources.py
+
+      - name: Record source observations
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source-observations.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record scheduled official source check"
+            git push
+          fi
 
       - name: Validate feed before publishing
         run: python3 validate_feed.py
