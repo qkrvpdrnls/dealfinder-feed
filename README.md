@@ -1,6 +1,6 @@
 # DealFinder public feed repository
 
-This directory is the complete contents of a separate public repository (suggested name: `dealfinder-feed`). Keep only the public snapshots and publishing/validation files here. Do not copy the app project, source CSVs, screenshots, API credentials, or private affiliate account details into this repository.
+This directory is the complete contents of the separate public repository `dealfinder-feed`. Keep only public snapshots and publishing/validation files here. Do not copy the app project, source CSVs, screenshots, API credentials, or private affiliate account details into this repository.
 
 ## Published files
 
@@ -13,6 +13,8 @@ The iOS app's `DealFinderFeedBaseURL` must be set to the directory URL ending in
 
 ## Publish
 
-Create a public GitHub repository named `dealfinder-feed`, upload the contents of this folder to its `main` branch, and enable GitHub Pages with **GitHub Actions** as the source. The workflow validates both files and publishes them on each push that changes a JSON file. It can also be run manually from the Actions tab.
+GitHub Pages is enabled with **GitHub Actions** as the source. The workflow validates both feed files and publishes them when they change. It also runs daily and can be started manually from the Actions tab.
 
-This repository currently hosts the curated snapshot copied from the app. It does not collect new offers from Toyota or Honda. A source collector must be implemented and scheduled separately before calling the offers themselves automatically updated. The workflow intentionally publishes only data that has passed validation.
+The scheduled source check in `collect_sources.py` downloads the official Toyota NorCal and Honda Bay Area offer pages, records their visible text and hashes in `source-observations.json`, and records blocked or changed page responses. This is a source-monitoring step: it does not yet parse the page contents into `offers.json`. The feed therefore remains the last reviewed snapshot until a brand-specific parser is added and validated. Honda currently returns HTTP 403 to the collector's ordinary request, so its source status is recorded as blocked; the script does not disguise itself as another crawler or replace data when a source cannot be read.
+
+Each daily run is visible in the Actions tab. A green run means the scheduled check completed and its observations were recorded; it does not mean the offer prices in the app were refreshed. Check `source-observations.json` to see which official page was reachable and when it was checked.
