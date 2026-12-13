@@ -32,6 +32,11 @@ jobs:
       - name: Check out feed snapshot
         uses: actions/checkout@v4
 
+      - name: Install browser collector
+        run: |
+          python3 -m pip install playwright==1.66.0
+          python3 -m playwright install --with-deps chromium
+
       - name: Collect official source observations
         id: collect
         continue-on-error: true
