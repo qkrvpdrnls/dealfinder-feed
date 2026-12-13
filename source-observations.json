@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-13T07:01:26+00:00",
+  "collectedAt": "2026-12-13T07:04:12+00:00",
   "note": "Source observations for review only. These are not parsed offer records and are not published as app data.",
   "sources": [
     {
@@ -10,11 +10,11 @@
         "94103"
       ],
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
-      "checkedAt": "2026-12-13T06:59:47+00:00",
+      "checkedAt": "2026-12-13T07:04:06+00:00",
       "status": "fetched",
       "httpStatus": 200,
       "host": "www.toyota.com",
-      "contentSha256": "7eeffe9c123fa2cb28ff765ad94c4924399769f0b9ff6a1cb74bf254fb70012d",
+      "contentSha256": "9ef6074bcc87bbc708f366113adcca8f3e62a5528e4281459df720fca6253131",
       "visibleText": [
         "Local Toyota Finance, Lease and Other Specials | Toyota.com",
         "rct",
@@ -85,16 +85,27 @@
         "Find a dealer near you.",
         "Explore by vehicle category.",
         "2027 Corolla",
+        "starting MSRP $23,325",
         "2027 Corolla Hatchback",
+        "starting MSRP $24,780",
         "2027 Prius",
+        "starting MSRP $28,755",
         "2027 Prius Plug-in Hybrid",
+        "starting MSRP $33,980",
         "2027 Camry",
+        "starting MSRP $29,700",
         "2027 GR86",
+        "starting MSRP $31,500",
         "2026 GR Corolla",
+        "starting MSRP $40,520",
         "2026 GR Supra",
+        "starting MSRP $58,300",
         "2027 Sienna",
+        "starting MSRP $42,900",
         "2027 Toyota Crown",
+        "starting MSRP $41,640",
         "2027 Mirai",
+        "starting MSRP $51,875",
         "1 of 11",
         "Browse by offer type.",
         "Cash",
@@ -357,13 +368,13 @@
         "94103"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94103",
-      "checkedAt": "2026-12-13T07:00:20+00:00",
-      "status": "unavailable",
+      "checkedAt": "2026-12-13T07:04:08+00:00",
+      "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
       "contentSha256": null,
       "visibleText": [],
-      "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"CURRENT OFFERS\") to be visible\n"
+      "error": "Forbidden"
     },
     {
       "brand": "Honda",
@@ -372,13 +383,13 @@
         "95112"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=95112",
-      "checkedAt": "2026-12-13T07:00:52+00:00",
-      "status": "unavailable",
+      "checkedAt": "2026-12-13T07:04:10+00:00",
+      "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
       "contentSha256": null,
       "visibleText": [],
-      "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"CURRENT OFFERS\") to be visible\n"
+      "error": "Forbidden"
     },
     {
       "brand": "Honda",
@@ -387,13 +398,13 @@
         "94590"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94590",
-      "checkedAt": "2026-12-13T07:01:24+00:00",
-      "status": "unavailable",
+      "checkedAt": "2026-12-13T07:04:12+00:00",
+      "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
       "contentSha256": null,
       "visibleText": [],
-      "error": "Locator.wait_for: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"CURRENT OFFERS\") to be visible\n"
+      "error": "Forbidden"
     }
   ]
 }
