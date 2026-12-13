@@ -42,10 +42,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git reset --mixed origin/main
           git add source-observations.json
           if ! git diff --cached --quiet; then
             git commit -m "Record scheduled official source check"
-            git pull --rebase origin main
             git push
           fi
 
