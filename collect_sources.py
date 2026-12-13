@@ -9,7 +9,6 @@ without an independently validated mapping could silently misstate a deal.
 from __future__ import annotations
 
 import hashlib
-import asyncio
 import json
 import re
 import sys
@@ -21,7 +20,6 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
-from playwright.async_api import async_playwright
 
 
 ROOT = Path(__file__).resolve().parent
@@ -123,66 +121,12 @@ def fetch(source: dict[str, object]) -> dict[str, object]:
     }
 
 
-async def fetch_honda_in_browser(source: dict[str, object], browser) -> dict[str, object]:
-    """Load Honda's client-rendered offers through a regular Chromium page."""
-    url = str(source["url"])
-    host = urlparse(url).hostname or "unknown"
-    page = await browser.new_page(locale="en-US")
-    try:
-        response = await page.goto(url, wait_until="domcontentloaded", timeout=60_000)
-        status = response.status if response else None
-        # Honda puts a ZIP/location gate over this client-rendered page. The
-        # URL supplies the ZIP; opening the gate reveals the public offer list.
-        gate = page.get_by_role("button", name=re.compile("zipgate|zip code|edit zipcode", re.I))
-        if await gate.count():
-            await gate.first.click(timeout=10_000)
-        await page.get_by_text("CURRENT OFFERS", exact=False).wait_for(state="visible", timeout=30_000)
-        await page.locator("body").get_by_text("CR-V", exact=True).wait_for(state="visible", timeout=30_000)
-        visible = await page.locator("body").inner_text(timeout=20_000)
-        if not re.search(r"\b(?:Lease|Finance|Special Program)\b", visible, re.I):
-            raise RuntimeError("Honda page loaded without visible offer cards")
-        parts = [re.sub(r"\s+", " ", line).strip() for line in visible.splitlines() if line.strip()]
-        encoded = visible.encode("utf-8")
-        return {
-            **source,
-            "checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "status": "fetched",
-            "httpStatus": status,
-            "host": host,
-            "contentSha256": hashlib.sha256(encoded).hexdigest(),
-            "visibleText": parts,
-            "error": None,
-        }
-    except Exception as exc:
-        return {
-            **source,
-            "checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "status": "blocked" if "403" in str(exc) or "forbidden" in str(exc).lower() else "unavailable",
-            "httpStatus": locals().get("status"),
-            "host": host,
-            "contentSha256": None,
-            "visibleText": [],
-            "error": str(exc)[:400],
-        }
-    finally:
-        await page.close()
-
-
 def main() -> int:
-    async def collect_all() -> list[dict[str, object]]:
-        async with async_playwright() as playwright:
-            browser = await playwright.chromium.launch()
-            observations = []
-            for source in SOURCES:
-                if source["brand"] == "Honda":
-                    observations.append(await fetch_honda_in_browser(source, browser))
-                else:
-                    observations.append(fetch(source))
-                await asyncio.sleep(2)
-            await browser.close()
-        return observations
-
-    observations = asyncio.run(collect_all())
+    observations = []
+    for index, source in enumerate(SOURCES):
+        if index:
+            time.sleep(2)
+        observations.append(fetch(source))
     payload = {
         "schemaVersion": 1,
         "collectedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
