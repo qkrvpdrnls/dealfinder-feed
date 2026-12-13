@@ -10,6 +10,7 @@ on:
       - "trims.json"
       - "validate_feed.py"
       - "collect_sources.py"
+      - "collect_toyota_offers.py"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
 
@@ -32,6 +33,11 @@ jobs:
       - name: Check out feed snapshot
         uses: actions/checkout@v4
 
+      - name: Collect and normalize Toyota offers
+        id: toyota
+        continue-on-error: true
+        run: python3 collect_toyota_offers.py
+
       - name: Collect official source observations
         id: collect
         continue-on-error: true
@@ -44,10 +50,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git reset --mixed origin/main
-          git add source-observations.json
+          git add offers.json source-observations.json toyota-collection-report.json
           if ! git diff --cached --quiet; then
-            git commit -m "Record scheduled official source check"
-            git push
+            git commit -m "Refresh Toyota offers and source checks"
+            git push origin HEAD:main
           fi
 
       - name: Validate feed before publishing
