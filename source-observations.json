@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-13T16:27:13+00:00",
+  "collectedAt": "2026-12-14T16:57:59+00:00",
   "note": "Source observations for review only. These are not parsed offer records and are not published as app data.",
   "sources": [
     {
@@ -10,11 +10,11 @@
         "94103"
       ],
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
-      "checkedAt": "2026-12-13T16:27:07+00:00",
+      "checkedAt": "2026-12-14T16:57:53+00:00",
       "status": "fetched",
       "httpStatus": 200,
       "host": "www.toyota.com",
-      "contentSha256": "da510fc34c7db4ecf6d66d92afd36d9dfe079a9a45f1674d43bf0e15a401b20b",
+      "contentSha256": "ea15a186bc2794ccfa516fdc6f7e9b35c902460d719144c5024cab6a4aa61772",
       "visibleText": [
         "Local Toyota Finance, Lease and Other Specials | Toyota.com",
         "rct",
@@ -368,7 +368,7 @@
         "94103"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94103",
-      "checkedAt": "2026-12-13T16:27:09+00:00",
+      "checkedAt": "2026-12-14T16:57:55+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -383,7 +383,7 @@
         "95112"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=95112",
-      "checkedAt": "2026-12-13T16:27:11+00:00",
+      "checkedAt": "2026-12-14T16:57:57+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -398,7 +398,7 @@
         "94590"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94590",
-      "checkedAt": "2026-12-13T16:27:13+00:00",
+      "checkedAt": "2026-12-14T16:57:59+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
