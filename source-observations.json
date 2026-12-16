@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-15T16:55:22+00:00",
+  "collectedAt": "2026-12-16T15:57:20+00:00",
   "note": "Source observations for review only. These are not parsed offer records and are not published as app data.",
   "sources": [
     {
@@ -10,11 +10,11 @@
         "94103"
       ],
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
-      "checkedAt": "2026-12-15T16:55:16+00:00",
+      "checkedAt": "2026-12-16T15:57:14+00:00",
       "status": "fetched",
       "httpStatus": 200,
       "host": "www.toyota.com",
-      "contentSha256": "d104ecb6f9d111cc29222fc6f8c93e4bd0b075e6baab7e870f3da56feca5956e",
+      "contentSha256": "4a4921f831d4b1f3a0adc242eec501cdeda75f6b59792620a5959700535fa3aa",
       "visibleText": [
         "Local Toyota Finance, Lease and Other Specials | Toyota.com",
         "rct",
@@ -96,8 +96,8 @@
         "starting MSRP $29,700",
         "2027 GR86",
         "starting MSRP $31,500",
-        "2026 GR Corolla",
-        "starting MSRP $40,520",
+        "2027 GR Corolla",
+        "starting MSRP $40,820",
         "2026 GR Supra",
         "starting MSRP $58,300",
         "2027 Sienna",
@@ -368,7 +368,7 @@
         "94103"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94103",
-      "checkedAt": "2026-12-15T16:55:18+00:00",
+      "checkedAt": "2026-12-16T15:57:16+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -383,7 +383,7 @@
         "95112"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=95112",
-      "checkedAt": "2026-12-15T16:55:20+00:00",
+      "checkedAt": "2026-12-16T15:57:18+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -398,7 +398,7 @@
         "94590"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94590",
-      "checkedAt": "2026-12-15T16:55:22+00:00",
+      "checkedAt": "2026-12-16T15:57:20+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
