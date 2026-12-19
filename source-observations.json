@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-18T15:55:11+00:00",
+  "collectedAt": "2026-12-19T15:50:36+00:00",
   "note": "Source observations for review only. These are not parsed offer records and are not published as app data.",
   "sources": [
     {
@@ -10,11 +10,11 @@
         "94103"
       ],
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
-      "checkedAt": "2026-12-18T15:55:05+00:00",
+      "checkedAt": "2026-12-19T15:50:30+00:00",
       "status": "fetched",
       "httpStatus": 200,
       "host": "www.toyota.com",
-      "contentSha256": "d663af4041e1e0ff34ffe8e9874c43125b966921a1d1918fdc93a59fbfa1abc1",
+      "contentSha256": "417796a6b52bdc830b68dde5ee902a92a12cb552b19f421a6564b467485363fa",
       "visibleText": [
         "Local Toyota Finance, Lease and Other Specials | Toyota.com",
         "rct",
@@ -89,7 +89,7 @@
         "2027 Corolla Hatchback",
         "starting MSRP $24,780",
         "2027 Prius",
-        "starting MSRP $28,855",
+        "starting MSRP $28,755",
         "2027 Prius Plug-in Hybrid",
         "starting MSRP $33,980",
         "2027 Camry",
@@ -368,7 +368,7 @@
         "94103"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94103",
-      "checkedAt": "2026-12-18T15:55:07+00:00",
+      "checkedAt": "2026-12-19T15:50:32+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -383,7 +383,7 @@
         "95112"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=95112",
-      "checkedAt": "2026-12-18T15:55:09+00:00",
+      "checkedAt": "2026-12-19T15:50:34+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -398,7 +398,7 @@
         "94590"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94590",
-      "checkedAt": "2026-12-18T15:55:11+00:00",
+      "checkedAt": "2026-12-19T15:50:36+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
