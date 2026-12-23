@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "collectedAt": "2026-12-23T07:13:05+00:00",
+  "brands": {
+    "Mazda": {
+      "status": "updated",
+      "verifiedZips": [
+        "94103",
+        "94063",
+        "95112",
+        "94601",
+        "94520",
+        "94901",
+        "94559",
+        "94590",
+        "95401"
+      ],
+      "offerCount": 45,
+      "previousOfferCount": 0,
+      "sources": [
+        {
+          "zip": "94103",
+          "status": "parsed",
+          "offers": 14
+        },
+        {
+          "zip": "94063",
+          "status": "parsed",
+          "offers": 19
+        },
+        {
+          "zip": "95112",
+          "status": "parsed",
+          "offers": 33
+        },
+        {
+          "zip": "94601",
+          "status": "parsed",
+          "offers": 13
+        },
+        {
+          "zip": "94520",
+          "status": "parsed",
+          "offers": 11
+        },
+        {
+          "zip": "94901",
+          "status": "parsed",
+          "offers": 29
+        },
+        {
+          "zip": "94559",
+          "status": "parsed",
+          "offers": 27
+        },
+        {
+          "zip": "94590",
+          "status": "parsed",
+          "offers": 5
+        },
+        {
+          "zip": "95401",
+          "status": "parsed",
+          "offers": 37
+        }
+      ],
+      "message": "Official ZIP responses parsed and rows replaced."
+    },
+    "Hyundai": {
+      "status": "updated",
+      "verifiedZips": [
+        "94103",
+        "94063",
+        "95112",
+        "94601",
+        "94520",
+        "94901",
+        "94559",
+        "94590",
+        "95401"
+      ],
+      "offerCount": 107,
+      "previousOfferCount": 0,
+      "sources": [
+        {
+          "zip": "94103",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "94063",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "95112",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "94601",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "94520",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "94901",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "94559",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "94590",
+          "status": "parsed",
+          "offers": 107
+        },
+        {
+          "zip": "95401",
+          "status": "parsed",
+          "offers": 107
+        }
+      ],
+      "message": "Official ZIP responses parsed and rows replaced."
+    },
+    "Kia": {
+      "status": "updated",
+      "verifiedZips": [
+        "94103",
+        "94063",
+        "95112",
+        "94601",
+        "94520",
+        "94901",
+        "94559",
+        "94590",
+        "95401"
+      ],
+      "offerCount": 181,
+      "previousOfferCount": 0,
+      "sources": [
+        {
+          "zip": "94103",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "94063",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "95112",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "94601",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "94520",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "94901",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "94559",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "94590",
+          "status": "parsed",
+          "offers": 181
+        },
+        {
+          "zip": "95401",
+          "status": "parsed",
+          "offers": 181
+        }
+      ],
+      "message": "Official ZIP responses parsed and rows replaced."
+    }
+  }
+}
