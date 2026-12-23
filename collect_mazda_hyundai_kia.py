@@ -199,15 +199,18 @@ def parse_kia(zip_code: str) -> list[dict]:
         page.goto(source, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_selector(".offer", timeout=60000)
         page.wait_for_timeout(2500)
-        cards = page.locator(".offer")
-        count = cards.count()
-        for index in range(count):
-            card = cards.nth(index)
-            kind_text = card.locator(".offer__type").inner_text().strip().lower()
+        cards = page.locator(".offer").evaluate_all("""nodes => nodes.map(card => ({
+            kind: card.querySelector('.offer__type')?.innerText?.trim() || '',
+            model: card.querySelector('.offer__model-name')?.innerText?.trim() || '',
+            title: card.querySelector('.offer__title')?.innerText?.trim() || '',
+            description: card.querySelector('.offer__description')?.innerText?.trim() || ''
+        }))""")
+        for card in cards:
+            kind_text = card["kind"].strip().lower()
             kind = {"lease": "lease", "finance": "finance", "cash": "cash"}.get(kind_text)
-            model_text = card.locator(".offer__model-name").inner_text().strip()
-            title = card.locator(".offer__title").inner_text().strip()
-            description = card.locator(".offer__description").inner_text().strip()
+            model_text = card["model"].strip()
+            title = card["title"].strip()
+            description = card["description"].strip()
             if not kind or not model_text or not title:
                 continue
             detail = ""
