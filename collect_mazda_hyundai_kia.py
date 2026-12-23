@@ -280,7 +280,14 @@ COLLECTORS = {"Mazda": parse_mazda, "Hyundai": parse_hyundai, "Kia": parse_kia}
 
 
 def signature(record: dict) -> str:
-    return json.dumps({k: v for k, v in record.items() if k not in {"snapshotDate", "verifiedZips", "sourceUrl"}}, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+    ignored = {"snapshotDate", "verifiedZips", "sourceUrl"}
+    if record.get("brand") == "Kia":
+        # Kia detail modals are opened once per year/model/trim, so identical
+        # cards from the other ZIPs may lack the same detail notes/expiry text.
+        # Their visible offer price, term, due amount, trim, and MSRP still
+        # define the same program and are used for identity.
+        ignored |= {"notes", "expiresOn", "expiresSource"}
+    return json.dumps({k: v for k, v in record.items() if k not in ignored}, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
 
 
 def main() -> int:
