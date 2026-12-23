@@ -12,6 +12,7 @@ on:
       - "validate_feed.py"
       - "collect_sources.py"
       - "collect_toyota_offers.py"
+      - "collect_mazda_hyundai_kia.py"
       - "apply_zip_coverage.py"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
@@ -40,6 +41,16 @@ jobs:
         continue-on-error: true
         run: python3 collect_toyota_offers.py
 
+      - name: Install browser for Kia's official offer results
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+
+      - name: Collect Mazda, Hyundai, and Kia offers
+        id: additional
+        continue-on-error: true
+        run: python3 collect_mazda_hyundai_kia.py
+
       - name: Collect official source observations
         id: collect
         continue-on-error: true
@@ -55,10 +66,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git reset --mixed origin/main
-          git add offers.json zip-coverage.json source-observations.json
-          if [ -f toyota-collection-report.json ]; then git add toyota-collection-report.json; fi
+          git add offers.json zip-coverage.json source-observations.json toyota-collection-report.json
+          if [ -f additional-collection-report.json ]; then git add additional-collection-report.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh Toyota offers and source checks"
+            git commit -m "Refresh official brand offers and source checks"
             git push origin HEAD:main
           fi
 
