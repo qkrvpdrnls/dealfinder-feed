@@ -200,6 +200,11 @@ def parse_kia(zip_code: str) -> list[dict]:
         page.goto(source, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_selector(".offer", timeout=60000)
         page.wait_for_timeout(2500)
+        # The cookie notice is an ARIA dialog too, so dismiss it before reading
+        # the offer modal. Rejecting optional cookies leaves only required ones.
+        reject_cookies = page.get_by_role("button", name="Reject All", exact=True)
+        if reject_cookies.count() and reject_cookies.first.is_visible():
+            reject_cookies.first.click(timeout=5000, force=True)
         cards = page.locator(".offer").evaluate_all("""nodes => nodes.map(card => ({
             kind: card.querySelector('.offer__type')?.innerText?.trim() || '',
             model: card.querySelector('.offer__model-name')?.innerText?.trim() || '',
@@ -231,19 +236,17 @@ def parse_kia(zip_code: str) -> list[dict]:
             if should_open_details:
                 detail_button = page.locator(".offer").nth(index).locator(".offer__details-cta")
                 if detail_button.count():
-                    # The card's detail span can sit beneath a full-card anchor
-                    # on some Kia variants. A DOM click triggers the site's own
-                    # Vue handler without the overlay blocking pointer actions.
-                    detail_button.evaluate("element => element.click()")
-                    dialog = page.locator('[role="dialog"]:visible').last
+                    # The card's detail span can sit beneath a full-card anchor.
+                    detail_button.click(timeout=10000, force=True)
+                    dialog = page.locator(".modal-dialog:visible").last
                     try:
-                        dialog.wait_for(state="visible", timeout=15000)
+                        dialog.wait_for(state="visible", timeout=8000)
                         detail = dialog.inner_text(timeout=10000).strip()
                     except Exception:
                         detail = ""
-                    close = page.locator('[role="dialog"] .modal-close').last
+                    close = page.locator(".modal-dialog:visible .modal-close").last
                     if close.count() and close.is_visible():
-                        close.click(timeout=5000)
+                        close.click(timeout=5000, force=True)
                 msrp_match = re.search(r"\$([\d,]+(?:\.\d{2})?)\s+MSRP\b", detail, re.I)
                 expiry_match = re.search(r"(?:take delivery by|offer ends|offer expires on)\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}|\d{1,2}/\d{1,2}/\d{4})", detail, re.I)
                 KIA_MSRP_CACHE[msrp_key] = number(msrp_match.group(1)) if msrp_match else None
