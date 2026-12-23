@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-23T16:06:02+00:00",
+  "collectedAt": "2026-12-23T20:20:04+00:00",
   "brands": {
     "Mazda": {
       "status": "updated",
@@ -15,53 +15,54 @@
         "94590",
         "95401"
       ],
-      "offerCount": 63,
-      "previousOfferCount": 47,
+      "offerCount": 45,
+      "previousOfferCount": 63,
+      "offersWithMsrp": 0,
       "sources": [
         {
           "zip": "94103",
           "status": "parsed",
-          "offers": 47
+          "offers": 45
         },
         {
           "zip": "94063",
           "status": "parsed",
-          "offers": 51
+          "offers": 45
         },
         {
           "zip": "95112",
           "status": "parsed",
-          "offers": 51
+          "offers": 45
         },
         {
           "zip": "94601",
           "status": "parsed",
-          "offers": 47
+          "offers": 45
         },
         {
           "zip": "94520",
           "status": "parsed",
-          "offers": 49
+          "offers": 45
         },
         {
           "zip": "94901",
           "status": "parsed",
-          "offers": 51
+          "offers": 45
         },
         {
           "zip": "94559",
           "status": "parsed",
-          "offers": 47
+          "offers": 45
         },
         {
           "zip": "94590",
           "status": "parsed",
-          "offers": 51
+          "offers": 45
         },
         {
           "zip": "95401",
           "status": "parsed",
-          "offers": 55
+          "offers": 45
         }
       ],
       "message": "Official ZIP responses parsed and rows replaced."
@@ -81,6 +82,7 @@
       ],
       "offerCount": 107,
       "previousOfferCount": 107,
+      "offersWithMsrp": 107,
       "sources": [
         {
           "zip": "94103",
@@ -131,7 +133,7 @@
       "message": "Official ZIP responses parsed and rows replaced."
     },
     "Kia": {
-      "status": "updated",
+      "status": "not-updated",
       "verifiedZips": [
         "94103",
         "94063",
@@ -145,54 +147,64 @@
       ],
       "offerCount": 181,
       "previousOfferCount": 181,
+      "offersWithMsrp": null,
       "sources": [
         {
           "zip": "94103",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "94063",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "95112",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "94601",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "94520",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "94901",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "94559",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "94590",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         },
         {
           "zip": "95401",
-          "status": "parsed",
-          "offers": 181
+          "status": "unavailable",
+          "offers": 0,
+          "error": "'Locator' object is not callable"
         }
       ],
-      "message": "Official ZIP responses parsed and rows replaced."
+      "message": "At least one ZIP/parser check failed; existing brand rows were preserved."
     }
   }
 }
