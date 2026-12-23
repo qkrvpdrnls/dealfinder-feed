@@ -220,7 +220,10 @@ def parse_kia(zip_code: str) -> list[dict]:
                 detail = ""
                 detail_button = page.locator(".offer").nth(index).locator(".offer__details-cta")
                 if detail_button.count():
-                    detail_button.click(timeout=15000)
+                    # The card's detail span can sit beneath a full-card anchor
+                    # on some Kia variants. A DOM click triggers the site's own
+                    # Vue handler without the overlay blocking pointer actions.
+                    detail_button.evaluate("element => element.click()")
                     dialog = page.locator('[role="dialog"]:visible').last
                     try:
                         dialog.wait_for(state="visible", timeout=15000)
