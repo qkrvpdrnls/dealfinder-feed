@@ -221,13 +221,13 @@ def parse_kia(zip_code: str) -> list[dict]:
                 detail_button = page.locator(".offer").nth(index).locator(".offer__details-cta")
                 if detail_button.count():
                     detail_button.click(timeout=15000)
-                    dialog = page.locator('[role="dialog"]:visible').last()
+                    dialog = page.locator('[role="dialog"]:visible').last
                     try:
                         dialog.wait_for(state="visible", timeout=15000)
                         detail = dialog.inner_text(timeout=10000).strip()
                     except Exception:
                         detail = ""
-                    close = page.locator('[role="dialog"] .modal-close').last()
+                    close = page.locator('[role="dialog"] .modal-close').last
                     if close.count() and close.is_visible():
                         close.click(timeout=5000)
                 msrp_match = re.search(r"\$([\d,]+(?:\.\d{2})?)\s+MSRP\b", detail, re.I)
