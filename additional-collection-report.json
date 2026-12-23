@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-23T20:25:09+00:00",
+  "collectedAt": "2026-12-23T21:02:34+00:00",
   "brands": {
     "Mazda": {
-      "status": "not-updated",
+      "status": "updated",
       "verifiedZips": [
         "94103",
         "94063",
@@ -15,24 +15,24 @@
         "94590",
         "95401"
       ],
-      "offerCount": 45,
+      "offerCount": 68,
       "previousOfferCount": 45,
-      "offersWithMsrp": null,
+      "offersWithMsrp": 0,
       "sources": [
         {
           "zip": "94103",
           "status": "parsed",
-          "offers": 0
+          "offers": 47
         },
         {
           "zip": "94063",
           "status": "parsed",
-          "offers": 0
+          "offers": 49
         },
         {
           "zip": "95112",
           "status": "parsed",
-          "offers": 36
+          "offers": 49
         },
         {
           "zip": "94601",
@@ -41,36 +41,31 @@
         },
         {
           "zip": "94520",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "HTTP Error 403: Forbidden"
+          "status": "parsed",
+          "offers": 47
         },
         {
           "zip": "94901",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "HTTP Error 403: Forbidden"
+          "status": "parsed",
+          "offers": 47
         },
         {
           "zip": "94559",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "HTTP Error 403: Forbidden"
+          "status": "parsed",
+          "offers": 55
         },
         {
           "zip": "94590",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "HTTP Error 403: Forbidden"
+          "status": "parsed",
+          "offers": 51
         },
         {
           "zip": "95401",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "HTTP Error 403: Forbidden"
+          "status": "parsed",
+          "offers": 56
         }
       ],
-      "message": "At least one ZIP/parser check failed; existing brand rows were preserved."
+      "message": "Official ZIP responses parsed and rows replaced."
     },
     "Hyundai": {
       "status": "updated",
@@ -138,7 +133,7 @@
       "message": "Official ZIP responses parsed and rows replaced."
     },
     "Kia": {
-      "status": "not-updated",
+      "status": "updated",
       "verifiedZips": [
         "94103",
         "94063",
@@ -150,45 +145,39 @@
         "94590",
         "95401"
       ],
-      "offerCount": 181,
+      "offerCount": 270,
       "previousOfferCount": 181,
-      "offersWithMsrp": null,
+      "offersWithMsrp": 164,
       "sources": [
         {
           "zip": "94103",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".offer\").nth(15).locator(\".offer__details-cta\")\n    - locator resolved to <span tabindex=\"0\" role=\"button\" data-v-61d282ee=\"\" class=\"offer__details-cta\" aria-label=\"Offer details. - 2027 Niro S FWD\">Offer details.</span>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <a targ"
+          "status": "parsed",
+          "offers": 181
         },
         {
           "zip": "94063",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".offer\").nth(24).locator(\".offer__details-cta\")\n    - locator resolved to <span tabindex=\"0\" role=\"button\" data-v-61d282ee=\"\" class=\"offer__details-cta\" aria-label=\"Offer details. - 2027 Sportage LX FWD\">Offer details.</span>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <a"
+          "status": "parsed",
+          "offers": 181
         },
         {
           "zip": "95112",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".offer\").nth(27).locator(\".offer__details-cta\")\n    - locator resolved to <span tabindex=\"0\" role=\"button\" data-v-61d282ee=\"\" class=\"offer__details-cta\" aria-label=\"Offer details. - 2027 Sportage\">Offer details.</span>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <a target"
+          "status": "parsed",
+          "offers": 181
         },
         {
           "zip": "94601",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".offer\").nth(123).locator(\".offer__details-cta\")\n    - locator resolved to <span tabindex=\"0\" role=\"button\" data-v-61d282ee=\"\" class=\"offer__details-cta\" aria-label=\"Offer details. - 2027 Sportage Hybrid\">Offer details.</span>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <"
+          "status": "parsed",
+          "offers": 181
         },
         {
           "zip": "94520",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".offer\").nth(168).locator(\".offer__details-cta\")\n    - locator resolved to <span tabindex=\"0\" role=\"button\" data-v-61d282ee=\"\" class=\"offer__details-cta\" aria-label=\"Offer details. - 2027 Telluride S FWD\">Offer details.</span>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <"
+          "status": "parsed",
+          "offers": 181
         },
         {
           "zip": "94901",
-          "status": "unavailable",
-          "offers": 0,
-          "error": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".offer\").nth(180).locator(\".offer__details-cta\")\n    - locator resolved to <span tabindex=\"0\" role=\"button\" data-v-61d282ee=\"\" class=\"offer__details-cta\" aria-label=\"Offer details. - 2027 EV3\">Offer details.</span>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - <a target=\"_b"
+          "status": "parsed",
+          "offers": 181
         },
         {
           "zip": "94559",
@@ -206,7 +195,7 @@
           "offers": 181
         }
       ],
-      "message": "At least one ZIP/parser check failed; existing brand rows were preserved."
+      "message": "Official ZIP responses parsed and rows replaced."
     }
   }
 }
