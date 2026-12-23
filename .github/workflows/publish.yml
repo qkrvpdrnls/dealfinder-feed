@@ -55,7 +55,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git reset --mixed origin/main
-          git add offers.json zip-coverage.json source-observations.json toyota-collection-report.json
+          git add offers.json zip-coverage.json source-observations.json
+          if [ -f toyota-collection-report.json ]; then git add toyota-collection-report.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh Toyota offers and source checks"
             git push origin HEAD:main
