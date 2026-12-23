@@ -8,8 +8,11 @@ on:
     paths:
       - "offers.json"
       - "trims.json"
+      - "zip-coverage.json"
       - "validate_feed.py"
       - "collect_sources.py"
+      - "collect_toyota_offers.py"
+      - "apply_zip_coverage.py"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
 
@@ -32,10 +35,18 @@ jobs:
       - name: Check out feed snapshot
         uses: actions/checkout@v4
 
+      - name: Collect and normalize Toyota offers
+        id: toyota
+        continue-on-error: true
+        run: python3 collect_toyota_offers.py
+
       - name: Collect official source observations
         id: collect
         continue-on-error: true
         run: python3 collect_sources.py
+
+      - name: Apply shared ZIP region to Honda and Toyota
+        run: python3 apply_zip_coverage.py
 
       - name: Record source observations
         if: always()
@@ -44,10 +55,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git reset --mixed origin/main
-          git add source-observations.json
+          git add offers.json zip-coverage.json source-observations.json toyota-collection-report.json
           if ! git diff --cached --quiet; then
-            git commit -m "Record scheduled official source check"
-            git push
+            git commit -m "Refresh Toyota offers and source checks"
+            git push origin HEAD:main
           fi
 
       - name: Validate feed before publishing
@@ -56,10 +67,10 @@ jobs:
       - name: Prepare static feed
         run: |
           mkdir -p _site/feed
-          cp offers.json trims.json _site/feed/
+          cp offers.json trims.json zip-coverage.json _site/feed/
           cat > _site/index.html <<'EOF'
           <!doctype html><meta charset="utf-8"><title>DealFinder feed</title>
-          <p>DealFinder offer feed. Files: <a href="feed/offers.json">offers.json</a> and <a href="feed/trims.json">trims.json</a>.</p>
+          <p>DealFinder offer feed. Files: <a href="feed/offers.json">offers.json</a>, <a href="feed/trims.json">trims.json</a>, and <a href="feed/zip-coverage.json">zip-coverage.json</a>.</p>
           EOF
 
       - name: Upload Pages artifact

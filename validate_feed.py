@@ -47,6 +47,18 @@ def main() -> None:
         root / "trims.json",
         {"brand", "model", "trim", "snapshotDate"},
     )
+    try:
+        coverage = json.loads((root / "zip-coverage.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        fail(f"cannot read zip-coverage.json: {exc}")
+    if not isinstance(coverage, dict) or not isinstance(coverage.get("zipToCounties"), dict) or not coverage["zipToCounties"]:
+        fail("zip-coverage.json must contain a non-empty zipToCounties object")
+    coverage_zips = set(coverage["zipToCounties"])
+    if any(not isinstance(zip_code, str) or len(zip_code) != 5 or not zip_code.isdigit() for zip_code in coverage_zips):
+        fail("zip-coverage.json contains an invalid five-digit ZIP")
+    region_id = coverage.get("regionId")
+    if not isinstance(region_id, str) or not region_id:
+        fail("zip-coverage.json must contain a regionId")
     for index, offer in enumerate(offers):
         valid_date(offer["snapshotDate"], "offers", index)
         if not all(isinstance(offer[key], str) and offer[key].strip() for key in ("brand", "region", "model")):
@@ -59,11 +71,16 @@ def main() -> None:
         source_url = offer["sourceUrl"]
         if source_url is not None and source_url and (not isinstance(source_url, str) or not source_url.startswith("https://")):
             fail(f"offers[{index}] sourceUrl must be HTTPS when present")
+        if offer["brand"] in {"Honda", "Toyota"} and offer["offerType"] != "certified_used":
+            if offer.get("coverageRegionId") != region_id:
+                fail(f"offers[{index}] is missing the shared ZIP coverage region")
+            if not coverage_zips.intersection(zips):
+                fail(f"offers[{index}] has no source-checked ZIP in the coverage region")
     for index, trim in enumerate(trims):
         valid_date(trim["snapshotDate"], "trims", index)
         if not all(isinstance(trim[key], str) and trim[key].strip() for key in ("brand", "model", "trim")):
             fail(f"trims[{index}] has an empty brand, model, or trim")
-    print(f"Validated {len(offers)} offers and {len(trims)} trims.")
+    print(f"Validated {len(offers)} offers, {len(trims)} trims, and {len(coverage_zips)} supported ZIP codes.")
 
 
 if __name__ == "__main__":

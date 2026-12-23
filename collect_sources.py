@@ -25,12 +25,6 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "source-observations.json"
 SOURCES = [
-    {
-        "brand": "Toyota",
-        "region": "Toyota NorCal dealer region",
-        "verifiedZips": ["94103"],
-        "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
-    },
     *[
         {
             "brand": "Honda",

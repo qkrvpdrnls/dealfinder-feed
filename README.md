@@ -8,6 +8,7 @@ GitHub Pages publishes:
 
 - `https://<owner>.github.io/<repository>/feed/offers.json`
 - `https://<owner>.github.io/<repository>/feed/trims.json`
+- `https://<owner>.github.io/<repository>/feed/zip-coverage.json`
 
 The iOS app's `DealFinderFeedBaseURL` must be set to the directory URL ending in `/feed/`.
 
@@ -15,6 +16,12 @@ The iOS app's `DealFinderFeedBaseURL` must be set to the directory URL ending in
 
 GitHub Pages is enabled with **GitHub Actions** as the source. The workflow validates both feed files and publishes them when they change. It also runs daily and can be started manually from the Actions tab.
 
-The scheduled source check in `collect_sources.py` reads the official Toyota NorCal and Honda Bay Area offer pages and records their visible text and hashes in `source-observations.json`. Honda returns HTTP 403 to both ordinary requests and headless Chromium from the GitHub Actions runner. The run records that access as blocked instead of trying to evade Honda's server restrictions. This is a source-monitoring step: it does not yet parse the page contents into `offers.json`, so the app feed remains the last reviewed snapshot until Honda provides an allowed automated access path and brand-specific parsers are added and validated.
+The daily GitHub Actions run invokes `collect_toyota_offers.py`, which reads Toyota's official NorCal offers page for the nine representative ZIP codes previously checked for this region. It extracts new vehicle lease, APR, and cash offers from Toyota's server-rendered page data, preserves the full displayed descriptions and disclaimers, and replaces only Toyota rows in `offers.json`. The collector updates Toyota rows only when all nine ZIP responses parse and pass completeness checks. It records the result in `toyota-collection-report.json`.
 
-Each daily run is visible in the Actions tab. A green run means the scheduled check completed and its observations were recorded; it does not mean the offer prices in the app were refreshed. Check `source-observations.json` to see which official page was reachable and when it was checked.
+`zip-coverage.json` provides one ZIP coverage rule for both Honda and Toyota. It includes 310 2020 Census ZIP Code Tabulation Areas (ZCTAs) that intersect one of Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, or Sonoma counties. It lists all counties intersected by each ZCTA, so a ZIP spanning a county line remains eligible and the app can show the boundary counties. The nine representative Toyota ZIPs and three source-checked Honda ZIPs stay in each offer's `verifiedZips` field. The iOS app uses `coverageRegionId` and the shared coverage file to decide which ZIPs can see those offers.
+
+ZCTAs approximate postal ZIP Codes. The Census Bureau notes that some valid USPS ZIPs have no ZCTA, including some PO Box or unique delivery codes. The coverage file may therefore omit those special codes. A ZIP spanning county lines also cannot identify the exact county from the five-digit input alone. The current rule includes it when any land area intersects one of the nine counties.
+
+Honda is still source-monitored separately by `collect_sources.py`. Honda returns HTTP 403 from the GitHub Actions runner, so the script records that restriction instead of bypassing it. Honda offer rows in `offers.json` remain manually reviewed snapshots. Toyota extraction is automatic, but the page's program coverage, eligibility, and terms should still be checked before relying on an offer.
+
+Each daily run is visible in the Actions tab. Check `toyota-collection-report.json` for source ZIP checks, parsed offer counts, and whether Toyota rows were updated. Check `source-observations.json` for Honda's latest access status. A completed Pages deployment publishes the current `offers.json`, `trims.json`, and `zip-coverage.json` snapshots.
