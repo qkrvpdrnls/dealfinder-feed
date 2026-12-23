@@ -26,6 +26,7 @@ ZIPS = ("94103", "94063", "95112", "94601", "94520", "94901", "94559", "94590", 
 UA = "DealFinderOfferMonitor/1.0 (+https://github.com/qkrvpdrnls/dealfinder-feed)"
 MAZDA_CODES = ("26CX5", "27CX5", "26C30", "27C30", "26C50", "27C50", "26C70", "27C70", "26C90", "27C90", "26C9P", "27C9P", "26M3S", "27M3S", "26M3H", "27M3H", "26MX5", "27MX5", "26MXR", "27MXR")
 BRAND_REGION = {"Mazda": "Mazda official ZIP-specific offers", "Hyundai": "Hyundai official ZIP-specific offers", "Kia": "Kia official ZIP-specific offers"}
+KIA_DETAIL_CACHE: dict[str, dict] = {}
 
 
 def fetch_json(url: str) -> object:
@@ -54,7 +55,7 @@ def parse_date(value: object) -> str | None:
     if not value:
         return None
     text = str(value).strip()
-    for fmt in ("%m/%d/%Y", "%Y-%m-%d", "%m/%d/%y"):
+    for fmt in ("%m/%d/%Y", "%Y-%m-%d", "%m/%d/%y", "%B %d, %Y", "%b %d, %Y"):
         try:
             return datetime.strptime(text, fmt).date().isoformat()
         except ValueError:
@@ -205,7 +206,7 @@ def parse_kia(zip_code: str) -> list[dict]:
             title: card.querySelector('.offer__title')?.innerText?.trim() || '',
             description: card.querySelector('.offer__description')?.innerText?.trim() || ''
         }))""")
-        for card in cards:
+        for index, card in enumerate(cards):
             kind_text = card["kind"].strip().lower()
             kind = {"lease": "lease", "finance": "finance", "cash": "cash"}.get(kind_text)
             model_text = card["model"].strip()
@@ -213,7 +214,27 @@ def parse_kia(zip_code: str) -> list[dict]:
             description = card["description"].strip()
             if not kind or not model_text or not title:
                 continue
-            detail = ""
+            cache_key = json.dumps([kind, model_text, title, description], ensure_ascii=False, separators=(",", ":"))
+            detail_info = KIA_DETAIL_CACHE.get(cache_key)
+            if detail_info is None:
+                detail = ""
+                detail_button = page.locator(".offer").nth(index).locator(".offer__details-cta")
+                if detail_button.count():
+                    detail_button.click(timeout=15000)
+                    dialog = page.locator('[role="dialog"]:visible').last()
+                    try:
+                        dialog.wait_for(state="visible", timeout=15000)
+                        detail = dialog.inner_text(timeout=10000).strip()
+                    except Exception:
+                        detail = ""
+                    close = page.locator('[role="dialog"] .modal-close').last()
+                    if close.count() and close.is_visible():
+                        close.click(timeout=5000)
+                msrp_match = re.search(r"\$([\d,]+(?:\.\d{2})?)\s+MSRP\b", detail, re.I)
+                expiry_match = re.search(r"(?:take delivery by|offer ends|offer expires on)\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}|\d{1,2}/\d{1,2}/\d{4})", detail, re.I)
+                detail_info = {"text": detail, "msrp": number(msrp_match.group(1)) if msrp_match else None, "expiresOn": parse_date(expiry_match.group(1)) if expiry_match else None}
+                KIA_DETAIL_CACHE[cache_key] = detail_info
+            detail = detail_info["text"]
             all_text = " ".join((title, description, detail))
             match = re.search(r"\b(20\d{2})\b\s+(.+)", model_text)
             if not match: continue
@@ -222,7 +243,8 @@ def parse_kia(zip_code: str) -> list[dict]:
             base = next((candidate for candidate in models if rest.casefold().startswith(candidate.casefold())), None)
             model = base or rest
             trim = rest[len(base):].strip() if base else None
-            rec = blank("Kia", zip_code, model, year, kind, title, source, None, clean(detail or description), trim or None)
+            rec = blank("Kia", zip_code, model, year, kind, title, source, detail_info.get("expiresOn"), clean(detail or description), trim or None)
+            rec["msrpUsd"] = detail_info.get("msrp")
             rec["eligibility"] = clean(description) or None
             if kind == "lease":
                 m = re.search(r"\$([\d,]+)\s*/?mo", all_text, re.I); rec["monthlyUsd"] = number(m.group(1)) if m else None
@@ -278,7 +300,7 @@ def main() -> int:
         rows = list(by_signature.values())
         old_count = sum(row.get("brand") == brand for row in offers)
         safe = okay and len(rows) >= 5 and len(rows) <= 800 and all(x["status"] == "parsed" for x in sources)
-        report["brands"][brand] = {"status": "updated" if safe else "not-updated", "verifiedZips": list(ZIPS), "offerCount": len(rows) if safe else old_count, "previousOfferCount": old_count, "sources": sources, "message": "Official ZIP responses parsed and rows replaced." if safe else "At least one ZIP/parser check failed; existing brand rows were preserved."}
+        report["brands"][brand] = {"status": "updated" if safe else "not-updated", "verifiedZips": list(ZIPS), "offerCount": len(rows) if safe else old_count, "previousOfferCount": old_count, "offersWithMsrp": sum(row.get("msrpUsd") is not None for row in rows) if safe else None, "sources": sources, "message": "Official ZIP responses parsed and rows replaced." if safe else "At least one ZIP/parser check failed; existing brand rows were preserved."}
         for row in rows: row["verifiedZips"] = sorted(set(row["verifiedZips"]))
         if safe:
             offers = [row for row in offers if row.get("brand") != brand] + rows
