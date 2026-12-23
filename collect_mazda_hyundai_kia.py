@@ -26,7 +26,7 @@ ZIPS = ("94103", "94063", "95112", "94601", "94520", "94901", "94559", "94590", 
 UA = "DealFinderOfferMonitor/1.0 (+https://github.com/qkrvpdrnls/dealfinder-feed)"
 MAZDA_CODES = ("26CX5", "27CX5", "26C30", "27C30", "26C50", "27C50", "26C70", "27C70", "26C90", "27C90", "26C9P", "27C9P", "26M3S", "27M3S", "26M3H", "27M3H", "26MX5", "27MX5", "26MXR", "27MXR")
 BRAND_REGION = {"Mazda": "Mazda official ZIP-specific offers", "Hyundai": "Hyundai official ZIP-specific offers", "Kia": "Kia official ZIP-specific offers"}
-KIA_DETAIL_CACHE: dict[str, dict] = {}
+KIA_MSRP_CACHE: dict[str, float | None] = {}
 
 
 def fetch_json(url: str) -> object:
@@ -214,10 +214,21 @@ def parse_kia(zip_code: str) -> list[dict]:
             description = card["description"].strip()
             if not kind or not model_text or not title:
                 continue
-            cache_key = json.dumps([kind, model_text, title, description], ensure_ascii=False, separators=(",", ":"))
-            detail_info = KIA_DETAIL_CACHE.get(cache_key)
-            if detail_info is None:
-                detail = ""
+            match = re.search(r"\b(20\d{2})\b\s+(.+)", model_text)
+            if not match: continue
+            year, rest = int(match.group(1)), match.group(2).strip()
+            models = ("Carnival MPV Hybrid", "Sportage Plug-in Hybrid", "Sorento Plug-in Hybrid", "Telluride Hybrid", "Carnival MPV", "Sportage Hybrid", "Sorento Hybrid", "Niro Plug-in Hybrid", "Niro EV", "Sportage", "Sorento", "Telluride", "Seltos Hybrid", "Seltos", "EV3", "EV6", "EV9", "K4 Hatchback", "K4", "K5")
+            base = next((candidate for candidate in models if rest.casefold().startswith(candidate.casefold())), None)
+            model = base or rest
+            trim = rest[len(base):].strip() if base else None
+            msrp_key = json.dumps([year, model, trim], ensure_ascii=False, separators=(",", ":"))
+            detail = ""
+            expires_on = None
+            # Kia repeats lease cards with different terms. Read one official
+            # detail per exact year/model/trim and reuse its MSRP across those
+            # cards and the nine ZIP checks. Cash-only cards stay summary-only.
+            should_open_details = kind in {"lease", "finance"} and msrp_key not in KIA_MSRP_CACHE
+            if should_open_details:
                 detail_button = page.locator(".offer").nth(index).locator(".offer__details-cta")
                 if detail_button.count():
                     # The card's detail span can sit beneath a full-card anchor
@@ -235,19 +246,12 @@ def parse_kia(zip_code: str) -> list[dict]:
                         close.click(timeout=5000)
                 msrp_match = re.search(r"\$([\d,]+(?:\.\d{2})?)\s+MSRP\b", detail, re.I)
                 expiry_match = re.search(r"(?:take delivery by|offer ends|offer expires on)\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}|\d{1,2}/\d{1,2}/\d{4})", detail, re.I)
-                detail_info = {"text": detail, "msrp": number(msrp_match.group(1)) if msrp_match else None, "expiresOn": parse_date(expiry_match.group(1)) if expiry_match else None}
-                KIA_DETAIL_CACHE[cache_key] = detail_info
-            detail = detail_info["text"]
+                KIA_MSRP_CACHE[msrp_key] = number(msrp_match.group(1)) if msrp_match else None
+                expires_on = parse_date(expiry_match.group(1)) if expiry_match else None
+            msrp = KIA_MSRP_CACHE.get(msrp_key)
             all_text = " ".join((title, description, detail))
-            match = re.search(r"\b(20\d{2})\b\s+(.+)", model_text)
-            if not match: continue
-            year, rest = int(match.group(1)), match.group(2).strip()
-            models = ("Carnival MPV Hybrid", "Sportage Plug-in Hybrid", "Sorento Plug-in Hybrid", "Telluride Hybrid", "Carnival MPV", "Sportage Hybrid", "Sorento Hybrid", "Niro Plug-in Hybrid", "Niro EV", "Sportage", "Sorento", "Telluride", "Seltos Hybrid", "Seltos", "EV3", "EV6", "EV9", "K4 Hatchback", "K4", "K5")
-            base = next((candidate for candidate in models if rest.casefold().startswith(candidate.casefold())), None)
-            model = base or rest
-            trim = rest[len(base):].strip() if base else None
-            rec = blank("Kia", zip_code, model, year, kind, title, source, detail_info.get("expiresOn"), clean(detail or description), trim or None)
-            rec["msrpUsd"] = detail_info.get("msrp")
+            rec = blank("Kia", zip_code, model, year, kind, title, source, expires_on, clean(detail or description), trim or None)
+            rec["msrpUsd"] = msrp
             rec["eligibility"] = clean(description) or None
             if kind == "lease":
                 m = re.search(r"\$([\d,]+)\s*/?mo", all_text, re.I); rec["monthlyUsd"] = number(m.group(1)) if m else None
