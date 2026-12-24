@@ -33,6 +33,9 @@ def link(offers, catalog):
         key = (norm(offer["brand"]), norm(model), offer["modelYear"], trim_key(trim))
         matches = index.get(key, [])
         offered_drive = drive(offer.get("drivetrain")) or drive(trim)
+        # Prius 2WD is front-wheel drive. Do not generalize this to rear-drive vehicles.
+        if offer["brand"] == "Toyota" and norm(model) == "prius" and offered_drive == "2WD":
+            offered_drive = "FWD"
         if offered_drive:
             matches = [r for r in matches if not drive(r.get("variant")) or drive(r.get("variant")) == offered_drive]
         elif len({drive(r.get("variant")) for r in matches if drive(r.get("variant"))}) > 1:

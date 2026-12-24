@@ -15,6 +15,7 @@ CATALOG = ROOT / "trims.json"
 OFFERS = ROOT / "offers.json"
 KIA = ROOT / "kia-trim-prices.json"
 REPORT = ROOT / "trim-msrp-report.json"
+REVIEWED = ROOT / "reviewed-trim-prices.json"
 
 
 def read(path):
@@ -186,6 +187,11 @@ def refresh():
             catalog.extend(rows)
             report[" ".join(map(str, target))] = {"count": len(rows), "error": error}
     catalog.extend(kia_rows())
+    if REVIEWED.exists():
+        reviewed = read(REVIEWED)
+        reviewed_models = {(r["brand"], norm(r["model"]), r["modelYear"]) for r in reviewed}
+        catalog = [r for r in catalog if (r["brand"], norm(r["model"]), r.get("modelYear")) not in reviewed_models]
+        catalog.extend(reviewed)
     write(CATALOG, catalog)
     write(REPORT, report)
 

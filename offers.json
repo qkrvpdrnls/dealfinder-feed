@@ -6243,10 +6243,10 @@
     "baseMsrpNote": null,
     "sourceFile": "Toyota official online offers",
     "sourceUrl": "https://www.toyota.com/norcal/deals-incentives/prius_lease_e5efd2da-1454-4f0b-83f5-a065941578e7/?vehicles=prius",
-    "linkedMsrpUsd": null,
-    "linkedMsrpLabel": null,
-    "linkedMsrpSource": null,
-    "linkedMsrpCheckedOn": null,
+    "linkedMsrpUsd": 28755,
+    "linkedMsrpLabel": "Starting MSRP",
+    "linkedMsrpSource": "https://pressroom.toyota.com/2027-toyota-prius-designed-to-stand-out-built-on-hybrid-innovation/",
+    "linkedMsrpCheckedOn": "2026-12-24",
     "coverageRegionId": "bay-area-nine-counties"
   },
   {

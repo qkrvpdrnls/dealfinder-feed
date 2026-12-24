@@ -17,6 +17,7 @@ on:
       - "collect_trim_msrp.py"
       - "kia-trim-prices.json"
       - "trim-msrp-report.json"
+      - "reviewed-trim-prices.json"
       - "msrp-collection-report.json"
       - "apply_zip_coverage.py"
       - ".github/workflows/publish.yml"
