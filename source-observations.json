@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-24T06:57:50+00:00",
+  "collectedAt": "2026-12-24T07:33:05+00:00",
   "note": "Source observations for review only. These are not parsed offer records and are not published as app data.",
   "sources": [
     {
@@ -10,7 +10,7 @@
         "94103"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94103",
-      "checkedAt": "2026-12-24T06:57:46+00:00",
+      "checkedAt": "2026-12-24T07:33:01+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -25,7 +25,7 @@
         "95112"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=95112",
-      "checkedAt": "2026-12-24T06:57:48+00:00",
+      "checkedAt": "2026-12-24T07:33:03+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
@@ -40,7 +40,7 @@
         "94590"
       ],
       "url": "https://automobiles.honda.com/tools/current-offers?zipcode=94590",
-      "checkedAt": "2026-12-24T06:57:50+00:00",
+      "checkedAt": "2026-12-24T07:33:05+00:00",
       "status": "blocked",
       "httpStatus": 403,
       "host": "automobiles.honda.com",
