@@ -12,6 +12,16 @@ GitHub Pages publishes:
 
 The iOS app's `DealFinderFeedBaseURL` must be set to the directory URL ending in `/feed/`.
 
+## MSRP catalog
+
+`trims.json` stores reference prices by brand, model, year, trim, and drivetrain when available. `collect_msrp.py` links prices to matching offers after every offer collection. Offers without a named trim or with conflicting prices remain unlinked. A starting MSRP and an advertised example MSRP can differ from the vehicle's selling price and may exclude destination or options.
+
+The daily workflow checks whether the Mazda, Hyundai, Kia, and Toyota catalogs have been refreshed in the current calendar year. It collects official data only when a refresh is due. If collection fails, the prior catalog is retained and the next run retries. Toyota refreshes named trims from model pages and retains older entries for unavailable pages. Kia and Mazda entries are prices from advertised examples for the named trim. They do not establish an exact vehicle configuration for every offer.
+
+Honda uses reviewed catalog snapshots because its configurator may deny automated access. Review the relevant model years annually, update the matching rows in `trims.json` with the official source URL, price label and check date, then run `python3 collect_msrp.py` to relink. Do not advance a check date without reviewing the source. `msrp-collection-report.json` records the latest collection status.
+
+Use `python3 collect_msrp.py --force --brand Hyundai` for an early refresh of an automated brand. The supported values are Mazda, Hyundai, Kia, and Toyota. Install Playwright and its Chromium browser for Kia.
+
 ## Publish
 
 GitHub Pages is enabled with **GitHub Actions** as the source. The workflow validates both feed files and publishes them when they change. It also runs daily and can be started manually from the Actions tab.

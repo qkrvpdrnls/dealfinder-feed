@@ -1,0 +1,27 @@
+{
+  "Hyundai": {
+    "status": "updated",
+    "checkedOn": "2026-12-23",
+    "count": 56
+  },
+  "Kia": {
+    "status": "updated",
+    "checkedOn": "2026-12-23",
+    "count": 53,
+    "source": "Previously checked official offer details"
+  },
+  "Mazda": {
+    "status": "updated",
+    "checkedOn": "2026-12-23",
+    "count": 8
+  },
+  "Honda": {
+    "status": "manual review",
+    "checkedOn": "2026-12-09"
+  },
+  "Toyota": {
+    "status": "updated",
+    "checkedOn": "2026-12-23",
+    "count": 14
+  }
+}

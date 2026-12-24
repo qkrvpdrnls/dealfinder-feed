@@ -13,6 +13,8 @@ on:
       - "collect_sources.py"
       - "collect_toyota_offers.py"
       - "collect_mazda_hyundai_kia.py"
+      - "collect_msrp.py"
+      - "msrp-collection-report.json"
       - "apply_zip_coverage.py"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
@@ -56,6 +58,9 @@ jobs:
         continue-on-error: true
         run: python3 collect_sources.py
 
+      - name: Refresh annual MSRP catalog and link matching offers
+        run: python3 collect_msrp.py --annual
+
       - name: Apply verified regional ZIP coverage
         run: python3 apply_zip_coverage.py
 
@@ -66,7 +71,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git reset --mixed origin/main
-          git add offers.json zip-coverage.json source-observations.json toyota-collection-report.json
+          git add offers.json trims.json msrp-collection-report.json zip-coverage.json source-observations.json toyota-collection-report.json
           if [ -f additional-collection-report.json ]; then git add additional-collection-report.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh official brand offers and source checks"
