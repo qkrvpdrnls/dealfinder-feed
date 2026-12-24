@@ -1,0 +1,186 @@
+{
+  "Hyundai Elantra 2026": {
+    "count": 6,
+    "error": null
+  },
+  "Hyundai Elantra Hybrid 2026": {
+    "count": 4,
+    "error": null
+  },
+  "Hyundai Elantra N 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai IONIQ 5 2027": {
+    "count": 5,
+    "error": null
+  },
+  "Hyundai IONIQ 5 N 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Ioniq 5 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Ioniq 9 2026": {
+    "count": 6,
+    "error": null
+  },
+  "Hyundai KONA 2027": {
+    "count": 4,
+    "error": null
+  },
+  "Hyundai Kona 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai PALISADE 2027": {
+    "count": 6,
+    "error": null
+  },
+  "Hyundai PALISADE HYBRID 2027": {
+    "count": 5,
+    "error": null
+  },
+  "Hyundai Palisade 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Palisade Hybrid 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai SANTA CRUZ 2027": {
+    "count": 3,
+    "error": null
+  },
+  "Hyundai SANTA FE 2027": {
+    "count": 5,
+    "error": null
+  },
+  "Hyundai SANTA FE HYBRID 2027": {
+    "count": 4,
+    "error": null
+  },
+  "Hyundai SONATA 2027": {
+    "count": 3,
+    "error": null
+  },
+  "Hyundai SONATA HYBRID 2027": {
+    "count": 3,
+    "error": null
+  },
+  "Hyundai Santa Cruz 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Santa Fe 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Santa Fe Hybrid 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Sonata 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Sonata Hybrid 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Hyundai Tucson 2026": {
+    "count": 6,
+    "error": null
+  },
+  "Hyundai Tucson Hybrid 2026": {
+    "count": 5,
+    "error": null
+  },
+  "Hyundai Tucson Plug-in Hybrid 2026": {
+    "count": 2,
+    "error": null
+  },
+  "Hyundai VENUE 2027": {
+    "count": 3,
+    "error": null
+  },
+  "Hyundai Venue 2026": {
+    "count": 0,
+    "error": null
+  },
+  "Mazda MAZDA CX-30 2026": {
+    "count": 8,
+    "error": null
+  },
+  "Mazda MAZDA CX-5 2026": {
+    "count": 5,
+    "error": null
+  },
+  "Mazda MAZDA CX-5 2027": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA CX-50 2026": {
+    "count": 7,
+    "error": null
+  },
+  "Mazda MAZDA CX-50 2027": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA CX-70 2026": {
+    "count": 5,
+    "error": null
+  },
+  "Mazda MAZDA CX-90 2026": {
+    "count": 6,
+    "error": null
+  },
+  "Mazda MAZDA CX-90 2027": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA CX-90 PHEV 2026": {
+    "count": 3,
+    "error": null
+  },
+  "Mazda MAZDA MX-5 MIATA 2026": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA MX-5 MIATA 2027": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA MX-5 MIATA RF 2026": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA MX-5 MIATA RF 2027": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA3 HATCHBACK 2026": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA3 HATCHBACK 2027": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA3 SEDAN 2026": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Mazda MAZDA3 SEDAN 2027": {
+    "count": 0,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "_meta": {
+    "checkedOn": "2026-12-24",
+    "kia": "Official Kia Media pricing tables, reviewed snapshot; refresh when new pricing is published."
+  }
+}

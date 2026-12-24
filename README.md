@@ -14,15 +14,11 @@ The iOS app's `DealFinderFeedBaseURL` must be set to the directory URL ending in
 
 ## MSRP catalog
 
-`trims.json` stores reference prices by brand, model, year, trim, and drivetrain when available. `collect_msrp.py` links prices to matching offers after every offer collection. Offers without a named trim or with conflicting prices remain unlinked. A starting MSRP and an advertised example MSRP can differ from the vehicle's selling price and may exclude destination or options.
+The app displays only the official starting/base MSRP for the named trim, matched by brand, model, year and trim. When multiple drivetrain prices exist, the offer must identify the drivetrain. Missing or ambiguous matches remain unavailable. Lease example MSRP and total SRP are not used for display or matching. MSRP can exclude destination and optional equipment.
 
-Lease details use the MSRP explicitly stated in that offer's official terms when available. Toyota's Total SRP is labeled Lease SRP. The app falls back to Reference MSRP when the lease terms do not state a price. These offer prices are collected with the offer details and are never copied to a different offer solely because the trim matches.
+`collect_msrp.py` links catalog prices to offers after collection. `collect_trim_msrp.py --refresh` reads Hyundai and Mazda trim pages and Toyota model pages when the annual refresh is due. Previously verified rows are retained when a page cannot be read. Honda uses reviewed snapshots. Kia uses the reviewed official Media pricing tables in `kia-trim-prices.json`; update those rows and their check dates after reviewing new tables. Do not advance check dates without checking the source. The annual report is `trim-msrp-report.json`.
 
-The daily workflow checks whether the Mazda, Hyundai, Kia, and Toyota catalogs have been refreshed in the current calendar year. It collects official data only when a refresh is due. If collection fails, the prior catalog is retained and the next run retries. Toyota refreshes named trims from model pages and retains older entries for unavailable pages. Kia and Mazda entries are prices from advertised examples for the named trim. They do not establish an exact vehicle configuration for every offer.
-
-Honda uses reviewed catalog snapshots because its configurator may deny automated access. Review the relevant model years annually, update the matching rows in `trims.json` with the official source URL, price label and check date, then run `python3 collect_msrp.py` to relink. Do not advance a check date without reviewing the source. `msrp-collection-report.json` records the latest collection status.
-
-Use `python3 collect_msrp.py --force --brand Hyundai` for an early refresh of an automated brand. The supported values are Mazda, Hyundai, Kia, and Toyota. Install Playwright and its Chromium browser for Kia.
+Run `python3 collect_msrp.py --force` for an early refresh or `python3 collect_msrp.py` to relink after editing the catalog.
 
 ## Publish
 

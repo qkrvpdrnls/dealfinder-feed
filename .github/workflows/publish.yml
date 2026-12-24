@@ -14,7 +14,9 @@ on:
       - "collect_toyota_offers.py"
       - "collect_mazda_hyundai_kia.py"
       - "collect_msrp.py"
-      - "lease_prices.py"
+      - "collect_trim_msrp.py"
+      - "kia-trim-prices.json"
+      - "trim-msrp-report.json"
       - "msrp-collection-report.json"
       - "apply_zip_coverage.py"
       - ".github/workflows/publish.yml"
@@ -73,6 +75,7 @@ jobs:
           git fetch origin main
           git reset --mixed origin/main
           git add offers.json trims.json msrp-collection-report.json zip-coverage.json source-observations.json toyota-collection-report.json
+          if [ -f trim-msrp-report.json ]; then git add trim-msrp-report.json; fi
           if [ -f additional-collection-report.json ]; then git add additional-collection-report.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh official brand offers and source checks"
