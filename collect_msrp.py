@@ -113,7 +113,7 @@ def collect_brand(brand):
     if brand == "Hyundai":
         rows = collectors.parse_hyundai("94103", collect_msrp=True)
     elif brand == "Mazda":
-        rows = collectors.parse_mazda("94103")
+        rows = collectors.parse_mazda("94103", collect_msrp=True)
     else:
         collectors.KIA_MSRP_CACHE.clear()
         rows = collectors.parse_kia("94103", collect_msrp=True)

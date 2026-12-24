@@ -68,6 +68,11 @@ def clean(value: object) -> str:
     return re.sub(r"\s+", " ", unescape(text)).strip()
 
 
+def without_msrp(text: str) -> str:
+    text = re.sub(r"\bMSRP\s*(?:of|:|is)?\s*\$[\d,]+(?:\.\d{2})?", "MSRP", text, flags=re.I)
+    return re.sub(r"\$[\d,]+(?:\.\d{2})?\s+MSRP\b", "MSRP", text, flags=re.I)
+
+
 def blank(brand: str, zip_code: str, model: str, year: int, kind: str, name: str, source: str, expires: object, notes: str, trim: str | None = None, drivetrain: str | None = None) -> dict:
     return {"snapshotDate": date.today().isoformat(), "brand": brand, "region": BRAND_REGION[brand], "model": model, "modelYear": year, "trim": trim, "drivetrain": drivetrain, "offerType": kind, "programName": name, "eligibility": None, "monthlyUsd": None, "termMonths": None, "dueAtSigningUsd": None, "milesPerYear": None, "aprPct": None, "aprTiers": [], "cashUsd": None, "trimScope": "named" if trim else None, "scopeText": trim, "trimCount": None, "expiresOn": parse_date(expires), "expiresSource": "official offer detail" if parse_date(expires) else None, "reviewFlag": "Auto-collected from the official brand source; confirm eligibility and dealer availability.", "verifiedZips": [zip_code], "msrpUsd": None, "netCapCostUsd": None, "residualUsd": None, "totalPaymentsUsd": None, "excessMileFeeUsd": None, "notes": notes or None, "baseMsrpUsd": None, "baseMsrpNote": None, "sourceFile": f"{brand} official offers", "sourceUrl": source}
 
@@ -103,6 +108,8 @@ def parse_hyundai(zip_code: str, collect_msrp: bool = False) -> list[dict]:
                         continue
                     seen.add(key)
                     notes = clean(offer.get("offerDetails") or offer.get("disclaimer") or offer.get("shortDescription"))
+                    if not collect_msrp:
+                        notes = without_msrp(notes)
                     rec = blank("Hyundai", zip_code, model, year, kind, str(offer.get("offerDisplayName") or typ.title()), url, offer.get("endDate"), notes, clean(offer.get("trimName")) or None, clean(offer.get("drivetrainName")) or None)
                     rec["eligibility"] = clean(offer.get("shortDescription")) or None
                     rec["monthlyUsd"] = number(offer.get("monthlyPayment")) if kind == "lease" else None
@@ -127,7 +134,7 @@ def parse_hyundai(zip_code: str, collect_msrp: bool = False) -> list[dict]:
     return result
 
 
-def parse_mazda(zip_code: str) -> list[dict]:
+def parse_mazda(zip_code: str, collect_msrp: bool = False) -> list[dict]:
     result: list[dict] = []
     for code in MAZDA_CODES:
         url = f"https://www.mazdausa.com/api/incentives/{zip_code}/{code}/4"
@@ -156,7 +163,8 @@ def parse_mazda(zip_code: str) -> list[dict]:
                     trim_label = clean(offer.get("trimAndTransmission") or offer.get("image", {}).get("alt"))
                     trim_match = re.search(r"\d{4}\s+Mazda\s+.+?\s+(.+?)(?:\s*\((?:AWD|FWD|RWD|2WD|4WD)|$)", trim_label, re.I)
                     drivetrain_match = re.search(r"\b(AWD|FWD|RWD|2WD|4WD)\b", trim_label, re.I)
-                    rec = blank("Mazda", zip_code, model, year, actual_kind, headline or clean(offer.get("incentiveName")), source, offer.get("expirationDate"), " ".join(x for x in (detail_text, disclaimer) if x), trim_match.group(1).strip() if trim_match else None, drivetrain_match.group(1).upper() if drivetrain_match else None)
+                    notes = " ".join(x for x in (detail_text, disclaimer) if x)
+                    rec = blank("Mazda", zip_code, model, year, actual_kind, headline or clean(offer.get("incentiveName")), source, offer.get("expirationDate"), notes if collect_msrp else without_msrp(notes), trim_match.group(1).strip() if trim_match else None, drivetrain_match.group(1).upper() if drivetrain_match else None)
                     rec["eligibility"] = clean(offer.get("incentiveType")) or None
                     # Mazda's API exposes full term/payment data in its structured card fields.
                     rec["monthlyUsd"] = number(offer.get("monthlyPayment")) if actual_kind == "lease" else None
@@ -249,13 +257,14 @@ def parse_kia(zip_code: str, collect_msrp: bool = False) -> list[dict]:
                     close = page.locator(".modal-dialog:visible .modal-close").last
                     if close.count() and close.is_visible():
                         close.click(timeout=5000, force=True)
-                msrp_match = re.search(r"\$([\d,]+(?:\.\d{2})?)\s+MSRP\b", detail, re.I)
+                msrp_match = re.search(r"\$([\d,]+(?:\.\d{2})?)\s+MSRP\b", detail, re.I) if collect_msrp else None
                 expiry_match = re.search(r"(?:take delivery by|offer ends|offer expires on)\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}|\d{1,2}/\d{1,2}/\d{4})", detail, re.I)
                 KIA_MSRP_CACHE[msrp_key] = number(msrp_match.group(1)) if collect_msrp and msrp_match else None
                 expires_on = parse_date(expiry_match.group(1)) if expiry_match else None
             msrp = KIA_MSRP_CACHE.get(msrp_key)
             all_text = " ".join((title, description, detail))
-            rec = blank("Kia", zip_code, model, year, kind, title, source, expires_on, clean(detail or description), trim or None)
+            notes = clean(detail or description)
+            rec = blank("Kia", zip_code, model, year, kind, title, source, expires_on, notes if collect_msrp else without_msrp(notes), trim or None)
             # Only the annual collector uses the detail observed on this card.
             rec["msrpUsd"] = msrp if collect_msrp and detail else None
             rec["eligibility"] = clean(description) or None
