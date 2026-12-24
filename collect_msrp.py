@@ -18,33 +18,52 @@ def link(offers, catalog):
         if row.get("msrpLabel") not in ("Starting MSRP", "Base MSRP", "Trim base MSRP"):
             continue
         index[(norm(row["brand"]), norm(row["model"]), row.get("modelYear"), trim_key(row.get("trim")))].append(row)
+
+    def find(offer, model, trim):
+        matches = index.get((norm(offer["brand"]), norm(model), offer["modelYear"], trim_key(trim)), [])
+        offered_drive = drive(offer.get("drivetrain")) or drive(trim)
+        toyota_fwd = {"prius", "corolla", "corollahybrid", "grandhighlanderhybrid"}
+        toyota_awd = {"c-hr", "corollacrosshybrid"}
+        if offer["brand"] == "Toyota":
+            if offered_drive == "2WD" and norm(model) in toyota_fwd:
+                offered_drive = "FWD"
+            if offered_drive == "4WD" and norm(model) in {norm(x) for x in toyota_awd}:
+                offered_drive = "AWD"
+        if offered_drive:
+            matches = [r for r in matches if not drive(r.get("variant")) or drive(r.get("variant")) == offered_drive]
+        elif len({drive(r.get("variant")) for r in matches if drive(r.get("variant"))}) > 1:
+            return None
+        if len({r.get("baseMsrpUsd") for r in matches if r.get("baseMsrpUsd")}) != 1:
+            return None
+        return next(r for r in matches if r.get("baseMsrpUsd"))
+
     count = 0
     for offer in offers:
         for field in ("leasePriceUsd", "leasePriceLabel", "leasePriceNote"):
             offer.pop(field, None)
-        for field in ("linkedMsrpUsd", "linkedMsrpLabel", "linkedMsrpSource", "linkedMsrpCheckedOn"):
+        for field in ("linkedMsrpUsd", "linkedMsrpLabel", "linkedMsrpSource", "linkedMsrpCheckedOn", "linkedTrimMsrps", "linkedMsrpNote"):
             offer[field] = None
         model, trim = offer.get("model"), offer.get("trim")
-        # Some Kia Niro cards put the trim in the model field.
         if offer.get("brand") == "Kia" and not trim and model and model.startswith("Niro "):
             model, trim = "Niro", model[5:]
         if not trim or not offer.get("modelYear"):
             continue
-        key = (norm(offer["brand"]), norm(model), offer["modelYear"], trim_key(trim))
-        matches = index.get(key, [])
-        offered_drive = drive(offer.get("drivetrain")) or drive(trim)
-        # Prius 2WD is front-wheel drive. Do not generalize this to rear-drive vehicles.
-        if offer["brand"] == "Toyota" and norm(model) == "prius" and offered_drive == "2WD":
-            offered_drive = "FWD"
-        if offered_drive:
-            matches = [r for r in matches if not drive(r.get("variant")) or drive(r.get("variant")) == offered_drive]
-        elif len({drive(r.get("variant")) for r in matches if drive(r.get("variant"))}) > 1:
+        trims = [t.strip() for t in trim.split(",") if t.strip()]
+        if len(trims) > 1:
+            found = [find(offer, model, t) for t in trims]
+            if all(found):
+                offer["linkedTrimMsrps"] = [{"trim": t, "msrpUsd": r["baseMsrpUsd"]} for t, r in zip(trims, found)]
+                offer["linkedMsrpSource"] = found[0].get("source")
+                offer["linkedMsrpCheckedOn"] = found[0].get("snapshotDate")
+                count += 1
             continue
-        if len({r.get("baseMsrpUsd") for r in matches if r.get("baseMsrpUsd")}) != 1:
+        row = find(offer, model, trim)
+        if not row:
             continue
-        row = next(r for r in matches if r.get("baseMsrpUsd"))
         offer.update(linkedMsrpUsd=row["baseMsrpUsd"], linkedMsrpLabel="Starting MSRP",
                      linkedMsrpSource=row.get("source"), linkedMsrpCheckedOn=row.get("snapshotDate"))
+        if "2-row configuration" in (row.get("reviewFlag") or ""):
+            offer["linkedMsrpNote"] = row["reviewFlag"]
         count += 1
     return count
 

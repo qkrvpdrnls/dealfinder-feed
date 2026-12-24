@@ -189,8 +189,8 @@ def refresh():
     catalog.extend(kia_rows())
     if REVIEWED.exists():
         reviewed = read(REVIEWED)
-        reviewed_models = {(r["brand"], norm(r["model"]), r["modelYear"]) for r in reviewed}
-        catalog = [r for r in catalog if (r["brand"], norm(r["model"]), r.get("modelYear")) not in reviewed_models]
+        reviewed_keys = {(r["brand"], norm(r["model"]), r["modelYear"], trim_key(r["trim"])) for r in reviewed}
+        catalog = [r for r in catalog if (r["brand"], norm(r["model"]), r.get("modelYear"), trim_key(r.get("trim"))) not in reviewed_keys]
         catalog.extend(reviewed)
     write(CATALOG, catalog)
     write(REPORT, report)
