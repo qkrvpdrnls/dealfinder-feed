@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-24T12:57:31+00:00",
+  "collectedAt": "2026-12-24T13:05:41+00:00",
   "brands": {
     "Mazda": {
       "status": "updated",
@@ -15,54 +15,54 @@
         "94590",
         "95401"
       ],
-      "offerCount": 68,
-      "previousOfferCount": 58,
+      "offerCount": 51,
+      "previousOfferCount": 68,
       "offersWithMsrp": 0,
       "sources": [
         {
           "zip": "94103",
           "status": "parsed",
-          "offers": 45
+          "offers": 49
         },
         {
           "zip": "94063",
           "status": "parsed",
-          "offers": 51
+          "offers": 30
         },
         {
           "zip": "95112",
           "status": "parsed",
-          "offers": 49
+          "offers": 41
         },
         {
           "zip": "94601",
           "status": "parsed",
-          "offers": 51
+          "offers": 45
         },
         {
           "zip": "94520",
           "status": "parsed",
-          "offers": 51
+          "offers": 31
         },
         {
           "zip": "94901",
           "status": "parsed",
-          "offers": 57
+          "offers": 35
         },
         {
           "zip": "94559",
           "status": "parsed",
-          "offers": 45
+          "offers": 35
         },
         {
           "zip": "94590",
           "status": "parsed",
-          "offers": 47
+          "offers": 4
         },
         {
           "zip": "95401",
           "status": "parsed",
-          "offers": 50
+          "offers": 45
         }
       ],
       "message": "Official ZIP responses parsed and rows replaced."
