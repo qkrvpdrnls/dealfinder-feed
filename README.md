@@ -1,37 +1,28 @@
-# DealFinder public feed repository
+# DealFinder reviewed feed
 
-This directory is the complete contents of the separate public repository `dealfinder-feed`. Keep only public snapshots and publishing/validation files here. Do not copy the app project, source CSVs, screenshots, API credentials, or private affiliate account details into this repository.
+The publisher reads only manually reviewed facts. It does not fetch manufacturer websites or bypass access restrictions. GitHub Actions builds and deploys the approved feed on changes and once daily. The daily run removes expired offers and approvals. No API keys or private permission documents belong in this public repository.
 
-## Published files
+## Review and publish
 
-GitHub Pages publishes:
+1. Obtain permission covering commercial consumer-app display and redistribution of the specific data. Retain the evidence privately. Verify the source, dates, trim, drivetrain, eligibility, ZIP scope, fees, exclusions and required advertising disclosures. A public webpage or a link does not grant permission.
+2. Prepare a JSON array privately using the field names in `publish_reviewed.py` (`OFFER_FIELDS` or `TRIM_FIELDS`). Write short factual summaries in your own words. Do not copy descriptions or full terms. Do not put unapproved candidates in this repository.
+3. For leases, confirm the payment count, term, amount due, first-payment inclusion and security-deposit status. Include material conditions in `conditionsSummary`. For each offer, use the official HTTPS listing or detail URL and an actual `snapshotDate` and `expiresOn`. Omit `coverageRegionId` unless the entire region has been verified. Never infer all ZIPs from a single ZIP.
+4. Fingerprint the private file with `python3 publish_reviewed.py --fingerprint offers --hash-file /path/to/reviewed.json` (use `trims` for prices). Each line corresponds to a row in order.
+5. Copy only authorized rows to `reviewed-offers.json` or `reviewed-trims.json`. Add each hash under `offers` or `trims` in `publication-approvals.json`. Include `authorizedForPublicApp: true`, `termsReviewed: true`, `rightsReference` (a nonconfidential reference), `reviewedOn`, `reviewValidUntil` and `rightsValidUntil` as YYYY-MM-DD dates. For regional coverage also set `regionalCoverageReviewed: true` only after confirming it.
+6. Run `python3 -m unittest -v test_publish_reviewed.py` and `python3 publish_reviewed.py --output-dir /tmp/dealfinder-preview`. Review the output before committing the reviewed inputs and approvals to GitHub. The workflow deploys to Pages automatically.
 
-- `https://<owner>.github.io/<repository>/feed/offers.json`
-- `https://<owner>.github.io/<repository>/feed/trims.json`
-- `https://<owner>.github.io/<repository>/feed/zip-coverage.json`
+Any change to a row changes its fingerprint and requires a fresh approval. Expired approvals are excluded. Missing approvals and invalid rows block the build. Revocation requires removing the approved row or updating the input and approval records, then redeploying. Public Git history may retain earlier content. Never put confidential evidence in these files.
 
-The iOS app's `DealFinderFeedBaseURL` must be set to the directory URL ending in `/feed/`.
+The publisher links MSRP only when a separately approved trim row matches brand, model, year, trim and any specified drivetrain. It does not use lease example MSRP. Add new official domains to the host allowlist only after checking ownership and permission. A URL check and a short-field limit cannot verify rights or legal compliance.
 
-## MSRP catalog
+## Optional local review helper
 
-The app displays only the official starting/base MSRP for the named trim, matched by brand, model, year and trim. When multiple drivetrain prices exist, the offer must identify the drivetrain. Missing or ambiguous matches remain unavailable. Lease example MSRP and total SRP are not used for display or matching. MSRP can exclude destination and optional equipment.
+From this directory, run `EDITOR=nano python3 stage_review.py --kind offers --input ../review-workspace/offer-candidates.json --index 1 --output-dir ../review-workspace/staged`. This opens the selected candidate for editing and asks for explicit confirmation of permission and terms. The candidate is a draft and is not evidence of permission. Use `--kind trims` with a separate private trim array for MSRP. The helper writes reviewed files into a private staging directory. It does not upload or approve anything automatically. Copy the staged files into the public feed repository only after checking their contents. Start from the latest repository inputs to avoid overwriting other approvals.
 
-`collect_msrp.py` links catalog prices to offers after collection. `collect_trim_msrp.py --refresh` reads Hyundai and Mazda trim pages and Toyota model pages when the annual refresh is due. Previously verified rows are retained when a page cannot be read. Honda uses reviewed snapshots. Kia uses the reviewed official Media pricing tables in `kia-trim-prices.json`; update those rows and their check dates after reviewing new tables. Do not advance check dates without checking the source. The annual report is `trim-msrp-report.json`. Reviewed official prices in `reviewed-trim-prices.json` take precedence for their model and year, including distinct drivetrain prices. Review these entries when the manufacturer changes its pricing.
+## App and deployment
 
-Run `python3 collect_msrp.py --force` for an early refresh or `python3 collect_msrp.py` to relink after editing the catalog.
+The app reads `/feed/offers.json`, `/feed/trims.json` and `/feed/zip-coverage.json`. It refreshes on launch and on pull-to-refresh. It rejects older unapproved snapshots and hides expired offers. An empty approved feed is valid.
 
-## Publish
+This checkout starts with no approved rows. Existing historical data has not been granted publication permission by this project. Keep private review material outside the public repository. The previous collectors are no longer run by the workflow.
 
-GitHub Pages is enabled with **GitHub Actions** as the source. The workflow validates both feed files and publishes them when they change. It also runs daily and can be started manually from the Actions tab.
-
-The daily GitHub Actions run invokes `collect_toyota_offers.py`, which reads Toyota's official NorCal offers page for the nine representative ZIP codes previously checked for this region. It extracts new vehicle lease, APR, and cash offers from Toyota's server-rendered page data, preserves the full displayed descriptions and disclaimers, and replaces only Toyota rows in `offers.json`. The collector updates Toyota rows only when all nine ZIP responses parse and pass completeness checks. It records the result in `toyota-collection-report.json`.
-
-The same workflow invokes `collect_mazda_hyundai_kia.py`. It reads Mazda's official ZIP incentive JSON, Hyundai's official featured-offer JSON service, and Kia's rendered official offers page. Mazda and Hyundai are parsed directly; Kia uses Playwright Chromium because its result page renders offers in the browser. The Kia collector opens the official detail for each unique year/model/trim once per run, captures MSRP and expiry when present, and reuses MSRP for matching cards and ZIPs. Each brand's rows are replaced independently only after all nine representative ZIPs return recognized, sufficiently complete offer data. A failed source/parser run preserves that brand's previous rows and is recorded in `additional-collection-report.json`. Hyundai and Kia rows receive the nine-county coverage rule only when their offer details match across all nine representative ZIPs. ZIP-specific Mazda rows remain limited to their individual `verifiedZips`.
-
-`zip-coverage.json` includes 310 2020 Census ZIP Code Tabulation Areas (ZCTAs) that intersect one of Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, or Sonoma counties. It lists all counties intersected by each ZCTA, so a ZIP spanning a county line remains eligible and the app can show the boundary counties. The app uses `coverageRegionId` and this file for Honda and Toyota, plus Hyundai and Kia rows whose offer details match across all nine representative ZIPs. Mazda rows whose offers vary by ZIP stay limited to their individual `verifiedZips`.
-
-ZCTAs approximate postal ZIP Codes. The Census Bureau notes that some valid USPS ZIPs have no ZCTA, including some PO Box or unique delivery codes. The coverage file may therefore omit those special codes. A ZIP spanning county lines also cannot identify the exact county from the five-digit input alone. The current rule includes it when any land area intersects one of the nine counties.
-
-Honda is still source-monitored separately by `collect_sources.py`. Honda returns HTTP 403 from the GitHub Actions runner, so the script records that restriction instead of bypassing it. Honda offer rows in `offers.json` remain manually reviewed snapshots. Toyota extraction is automatic, but the page's program coverage, eligibility, and terms should still be checked before relying on an offer.
-
-Each daily run is visible in the Actions tab. Check `toyota-collection-report.json` for source ZIP checks, parsed offer counts, and whether Toyota rows were updated. Check `source-observations.json` for Honda's latest access status. A completed Pages deployment publishes the current `offers.json`, `trims.json`, and `zip-coverage.json` snapshots.
+Review lease and finance advertising disclosures with qualified counsel before release. See the FTC's [consumer lease advertising guidance](https://www.ftc.gov/business-guidance/resources/advertising-consumer-leases). Links alone may not satisfy required disclosures.

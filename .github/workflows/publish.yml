@@ -1,4 +1,4 @@
-name: Publish DealFinder feed
+name: Publish reviewed DealFinder feed
 
 on:
   schedule:
@@ -6,25 +6,17 @@ on:
   push:
     branches: [main]
     paths:
-      - "offers.json"
-      - "trims.json"
+      - "reviewed-offers.json"
+      - "reviewed-trims.json"
+      - "publication-approvals.json"
       - "zip-coverage.json"
-      - "validate_feed.py"
-      - "collect_sources.py"
-      - "collect_toyota_offers.py"
-      - "collect_mazda_hyundai_kia.py"
-      - "collect_msrp.py"
-      - "collect_trim_msrp.py"
-      - "kia-trim-prices.json"
-      - "trim-msrp-report.json"
-      - "reviewed-trim-prices.json"
-      - "msrp-collection-report.json"
-      - "apply_zip_coverage.py"
+      - "publish_reviewed.py"
+      - "test_publish_reviewed.py"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -39,67 +31,17 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Check out feed snapshot
-        uses: actions/checkout@v4
-
-      - name: Collect and normalize Toyota offers
-        id: toyota
-        continue-on-error: true
-        run: python3 collect_toyota_offers.py
-
-      - name: Install browser for Kia's official offer results
+      - uses: actions/checkout@v4
+      - name: Test publisher
+        run: python3 -m unittest -v test_publish_reviewed.py
+      - name: Build approved feed
+        run: python3 publish_reviewed.py --output-dir _site/feed
+      - name: Prepare landing page
         run: |
-          python3 -m pip install playwright
-          python3 -m playwright install --with-deps chromium
-
-      - name: Collect Mazda, Hyundai, and Kia offers
-        id: additional
-        continue-on-error: true
-        run: python3 collect_mazda_hyundai_kia.py
-
-      - name: Collect official source observations
-        id: collect
-        continue-on-error: true
-        run: python3 collect_sources.py
-
-      - name: Refresh annual MSRP catalog and link matching offers
-        run: python3 collect_msrp.py --annual
-
-      - name: Apply verified regional ZIP coverage
-        run: python3 apply_zip_coverage.py
-
-      - name: Record source observations
-        if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin main
-          git reset --mixed origin/main
-          git add offers.json trims.json msrp-collection-report.json zip-coverage.json source-observations.json toyota-collection-report.json
-          if [ -f trim-msrp-report.json ]; then git add trim-msrp-report.json; fi
-          if [ -f additional-collection-report.json ]; then git add additional-collection-report.json; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Refresh official brand offers and source checks"
-            git push origin HEAD:main
-          fi
-
-      - name: Validate feed before publishing
-        run: python3 validate_feed.py
-
-      - name: Prepare static feed
-        run: |
-          mkdir -p _site/feed
-          cp offers.json trims.json zip-coverage.json _site/feed/
-          cat > _site/index.html <<'EOF'
-          <!doctype html><meta charset="utf-8"><title>DealFinder feed</title>
-          <p>DealFinder offer feed. Files: <a href="feed/offers.json">offers.json</a>, <a href="feed/trims.json">trims.json</a>, and <a href="feed/zip-coverage.json">zip-coverage.json</a>.</p>
-          EOF
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+          echo '<!doctype html><meta charset="utf-8"><title>DealFinder feed</title><p>Reviewed feed</p>' > _site/index.html
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-
       - name: Deploy feed
         id: deployment
         uses: actions/deploy-pages@v4
