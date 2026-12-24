@@ -19,6 +19,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from lease_prices import apply_lease_price
+
 ROOT = Path(__file__).resolve().parent
 OFFERS_PATH = ROOT / "offers.json"
 REPORT_PATH = ROOT / "additional-collection-report.json"
@@ -107,10 +109,12 @@ def parse_hyundai(zip_code: str, collect_msrp: bool = False) -> list[dict]:
                     if key in seen:
                         continue
                     seen.add(key)
-                    notes = clean(offer.get("offerDetails") or offer.get("disclaimer") or offer.get("shortDescription"))
+                    raw_notes = clean(offer.get("offerDetails") or offer.get("disclaimer") or offer.get("shortDescription"))
+                    notes = raw_notes
                     if not collect_msrp:
                         notes = without_msrp(notes)
                     rec = blank("Hyundai", zip_code, model, year, kind, str(offer.get("offerDisplayName") or typ.title()), url, offer.get("endDate"), notes, clean(offer.get("trimName")) or None, clean(offer.get("drivetrainName")) or None)
+                    apply_lease_price(rec, raw_notes)
                     rec["eligibility"] = clean(offer.get("shortDescription")) or None
                     rec["monthlyUsd"] = number(offer.get("monthlyPayment")) if kind == "lease" else None
                     rec["termMonths"] = integer(offer.get("term")) if kind in {"lease", "finance"} else None
@@ -165,6 +169,7 @@ def parse_mazda(zip_code: str, collect_msrp: bool = False) -> list[dict]:
                     drivetrain_match = re.search(r"\b(AWD|FWD|RWD|2WD|4WD)\b", trim_label, re.I)
                     notes = " ".join(x for x in (detail_text, disclaimer) if x)
                     rec = blank("Mazda", zip_code, model, year, actual_kind, headline or clean(offer.get("incentiveName")), source, offer.get("expirationDate"), notes if collect_msrp else without_msrp(notes), trim_match.group(1).strip() if trim_match else None, drivetrain_match.group(1).upper() if drivetrain_match else None)
+                    apply_lease_price(rec, disclaimer)
                     rec["eligibility"] = clean(offer.get("incentiveType")) or None
                     # Mazda's API exposes full term/payment data in its structured card fields.
                     rec["monthlyUsd"] = number(offer.get("monthlyPayment")) if actual_kind == "lease" else None
@@ -265,6 +270,8 @@ def parse_kia(zip_code: str, collect_msrp: bool = False) -> list[dict]:
             all_text = " ".join((title, description, detail))
             notes = clean(detail or description)
             rec = blank("Kia", zip_code, model, year, kind, title, source, expires_on, notes if collect_msrp else without_msrp(notes), trim or None)
+            # Only the card whose detail was opened can use its MSRP.
+            apply_lease_price(rec, detail)
             # Only the annual collector uses the detail observed on this card.
             rec["msrpUsd"] = msrp if collect_msrp and detail else None
             rec["eligibility"] = clean(description) or None
@@ -298,7 +305,7 @@ def signature(record: dict) -> str:
         # cards from the other ZIPs may lack the same detail notes/expiry text.
         # Their visible offer price, term, due amount, trim, and MSRP still
         # define the same program and are used for identity.
-        ignored |= {"notes", "expiresOn", "expiresSource"}
+        ignored |= {"notes", "expiresOn", "expiresSource", "leasePriceUsd", "leasePriceLabel", "leasePriceNote"}
     return json.dumps({k: v for k, v in record.items() if k not in ignored}, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
 
 
@@ -317,6 +324,9 @@ def main() -> int:
                     key = signature(row)
                     if key in by_signature:
                         by_signature[key]["verifiedZips"].append(zip_code)
+                        for field in ("leasePriceUsd", "leasePriceLabel", "leasePriceNote"):
+                            if row.get(field) is not None and by_signature[key].get(field) is None:
+                                by_signature[key][field] = row[field]
                     else:
                         by_signature[key] = row
                 sources.append({"zip": zip_code, "status": "parsed", "offers": len(rows)})

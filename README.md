@@ -16,6 +16,8 @@ The iOS app's `DealFinderFeedBaseURL` must be set to the directory URL ending in
 
 `trims.json` stores reference prices by brand, model, year, trim, and drivetrain when available. `collect_msrp.py` links prices to matching offers after every offer collection. Offers without a named trim or with conflicting prices remain unlinked. A starting MSRP and an advertised example MSRP can differ from the vehicle's selling price and may exclude destination or options.
 
+Lease details use the MSRP explicitly stated in that offer's official terms when available. Toyota's Total SRP is labeled Lease SRP. The app falls back to Reference MSRP when the lease terms do not state a price. These offer prices are collected with the offer details and are never copied to a different offer solely because the trim matches.
+
 The daily workflow checks whether the Mazda, Hyundai, Kia, and Toyota catalogs have been refreshed in the current calendar year. It collects official data only when a refresh is due. If collection fails, the prior catalog is retained and the next run retries. Toyota refreshes named trims from model pages and retains older entries for unavailable pages. Kia and Mazda entries are prices from advertised examples for the named trim. They do not establish an exact vehicle configuration for every offer.
 
 Honda uses reviewed catalog snapshots because its configurator may deny automated access. Review the relevant model years annually, update the matching rows in `trims.json` with the official source URL, price label and check date, then run `python3 collect_msrp.py` to relink. Do not advance a check date without reviewing the source. `msrp-collection-report.json` records the latest collection status.

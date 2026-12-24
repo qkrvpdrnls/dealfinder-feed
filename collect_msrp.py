@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 import collect_mazda_hyundai_kia as collectors
+from lease_prices import apply_lease_price
 
 ROOT = Path(__file__).resolve().parent
 CATALOG = ROOT / "trims.json"
@@ -206,6 +207,12 @@ def link(offers, catalog):
         index[key].append(row)
     count = 0
     for offer in offers:
+        if offer.get("offerType") == "lease" and not offer.get("leasePriceUsd"):
+            apply_lease_price(offer, offer.get("notes"))
+            if (not offer.get("leasePriceUsd") and offer.get("brand") == "Honda"
+                    and offer.get("msrpUsd") and "MSRP includes" in (offer.get("notes") or "")):
+                offer.update(leasePriceUsd=offer["msrpUsd"], leasePriceLabel="Lease MSRP",
+                             leasePriceNote="Includes destination" if "includes destination" in offer["notes"].lower() else None)
         # These brands use the annual catalog. Earlier Kia snapshots also
         # reused one card's MSRP across other cards.
         if offer.get("brand") in {"Kia", "Hyundai"}:

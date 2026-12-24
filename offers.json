@@ -40,7 +40,10 @@
     "linkedMsrpUsd": 28395.0,
     "linkedMsrpLabel": "Starting MSRP",
     "linkedMsrpSource": "Honda model trim list (screenshot; model year per owner, not shown on image)",
-    "linkedMsrpCheckedOn": "2026-12-09"
+    "linkedMsrpCheckedOn": "2026-12-09",
+    "leasePriceUsd": 29690,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-23",
@@ -5103,7 +5106,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/rav4pluginhybrid/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 43434.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5155,7 +5161,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/bz/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 40309.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5207,7 +5216,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/bzwoodland/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 46895.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5259,7 +5271,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/tundra/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 73187.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5311,7 +5326,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 48763.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5363,7 +5381,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/camry/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31214.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5415,7 +5436,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/4runner/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 56054.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5467,7 +5491,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/camry/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 37704.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5519,7 +5546,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/priuspluginhybrid/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36214.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5571,7 +5601,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/camry/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36414.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5623,7 +5656,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/tacoma/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 51009.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5675,7 +5711,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/tundra/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 53904.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5727,7 +5766,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/4runner/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 46883.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5779,7 +5821,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 39059.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5831,7 +5876,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31699.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5883,7 +5931,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/tacoma/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 42849.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -5935,7 +5986,10 @@
     "linkedMsrpLabel": "Trim base MSRP",
     "linkedMsrpSource": "https://www.toyota.com/rav4/2026/",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 33834.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -6143,7 +6197,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 26779.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -6247,7 +6304,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 30404.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -6871,7 +6931,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 24929.0,
+    "leasePriceLabel": "Lease SRP",
+    "leasePriceNote": null
   },
   {
     "snapshotDate": "2026-12-24",
@@ -7493,7 +7556,10 @@
     "linkedMsrpUsd": 31990.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 31990.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -7692,7 +7758,10 @@
     "linkedMsrpUsd": 28060.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 28060.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -7937,7 +8006,10 @@
     "linkedMsrpUsd": 29900.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 29900.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -8084,7 +8156,10 @@
     "linkedMsrpUsd": 42750.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 42750.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -8378,7 +8453,10 @@
     "linkedMsrpUsd": 43450.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 43450.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -8574,7 +8652,10 @@
     "linkedMsrpUsd": 58700.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 58700.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -8819,7 +8900,10 @@
     "linkedMsrpUsd": null,
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
-    "linkedMsrpCheckedOn": null
+    "linkedMsrpCheckedOn": null,
+    "leasePriceUsd": 25540.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -9064,7 +9148,10 @@
     "linkedMsrpUsd": null,
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
-    "linkedMsrpCheckedOn": null
+    "linkedMsrpCheckedOn": null,
+    "leasePriceUsd": 26840.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -9309,7 +9396,10 @@
     "linkedMsrpUsd": 34230.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 34230.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -9554,7 +9644,10 @@
     "linkedMsrpUsd": 39720.0,
     "linkedMsrpLabel": "Advertised example MSRP before destination",
     "linkedMsrpSource": "https://www.mazdausa.com/shopping-tools/special-offers-and-incentives?zipCode=94103",
-    "linkedMsrpCheckedOn": "2026-12-23"
+    "linkedMsrpCheckedOn": "2026-12-23",
+    "leasePriceUsd": 39720.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Destination charge is additional"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -9703,7 +9796,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36950.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -9754,7 +9850,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 39490.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -9907,7 +10006,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 38300.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -9958,7 +10060,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 40590.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10111,7 +10216,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36650.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10162,7 +10270,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 39190.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10315,7 +10426,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 38000.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10366,7 +10480,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 40290.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10519,7 +10636,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31350.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10570,7 +10690,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 32700.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10723,7 +10846,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 32950.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10774,7 +10900,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 35900.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10927,7 +11056,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 42325.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -10978,7 +11110,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 50550.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11131,7 +11266,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 39400.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11182,7 +11320,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 41850.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11335,7 +11476,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 39150.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11386,7 +11530,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 41450.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11539,7 +11686,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 60605.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11590,7 +11740,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 64415.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11743,7 +11896,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 46210.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11794,7 +11950,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 49570.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11947,7 +12106,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 45760.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -11998,7 +12160,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 49120.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12151,7 +12316,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 26945.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12202,7 +12370,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28920.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12355,7 +12526,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 41385.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12406,7 +12580,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 43890.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12559,7 +12736,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 41035.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12610,7 +12790,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 43540.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12763,7 +12946,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 30745.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12814,7 +13000,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 33995.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -12967,7 +13156,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28895.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13018,7 +13210,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 30695.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13171,7 +13366,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 30495.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13222,7 +13420,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 33745.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13375,7 +13576,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28745.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13426,7 +13630,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 30445.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13579,7 +13786,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 24120.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13630,7 +13840,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 25245.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13783,7 +13996,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36595.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -13885,7 +14101,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 61550.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14089,7 +14308,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28475.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14242,7 +14464,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 27100.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14293,7 +14518,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28275.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14446,7 +14674,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31950.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14497,7 +14728,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36350.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14650,7 +14884,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31350.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14701,7 +14938,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 33000.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14854,7 +15094,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 22400.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -14905,7 +15148,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 24675.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15007,7 +15253,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 22200.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15058,7 +15307,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.hyundaiusa.com/us/en/offers?zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 24475.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15211,7 +15463,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 42745.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15313,7 +15568,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 46745.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15415,7 +15673,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28885.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15568,7 +15829,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31685.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15721,7 +15985,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31385.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -15874,7 +16141,10 @@
     "linkedMsrpLabel": null,
     "linkedMsrpSource": null,
     "linkedMsrpCheckedOn": null,
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 32085.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -16129,7 +16399,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 30285.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -16231,7 +16504,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 32085.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -16333,7 +16609,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 30485.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -16588,7 +16867,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 32285.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -16843,7 +17125,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 33885.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -16945,7 +17230,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36785.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -17047,7 +17335,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 38785.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -17149,7 +17440,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 34085.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -17353,7 +17647,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36985.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -17455,7 +17752,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 38985.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -17761,7 +18061,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 38935.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -17863,7 +18166,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 40935.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -17965,7 +18271,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 39035.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -18220,7 +18529,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 41035.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -18322,7 +18634,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 26235.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -18475,7 +18790,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 26335.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -18628,7 +18946,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 24635.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -18781,7 +19102,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 25735.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -18883,7 +19207,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 24835.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -18985,7 +19312,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 25835.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -19291,7 +19621,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28735.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -19393,7 +19726,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28935.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -19648,7 +19984,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 42935.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -19750,7 +20089,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 43035.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -20056,7 +20398,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 41195.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -20311,7 +20656,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 40385.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -20413,7 +20761,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 42185.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -20515,7 +20866,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 40585.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -20719,7 +21073,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 42385.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -20974,7 +21331,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31985.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -21076,7 +21436,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 34285.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -21229,7 +21592,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 32085.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -21484,7 +21850,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 32785.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -21586,7 +21955,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 34385.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -21841,7 +22213,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 41985.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -21943,7 +22318,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 42085.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -22198,7 +22576,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 59545.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -22351,7 +22732,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 65545.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -22504,7 +22888,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 59635.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -22555,7 +22942,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 65735.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -22810,7 +23200,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 49785.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -22963,7 +23356,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 26485.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -23116,7 +23512,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 28185.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -23269,7 +23668,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 48035.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -23473,7 +23875,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 50035.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -23626,7 +24031,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 43635.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -23830,7 +24238,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 45635.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -23932,7 +24343,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 29885.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -24034,7 +24448,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 31585.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -24238,7 +24655,10 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 36485.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   },
   {
     "snapshotDate": "2026-12-24",
@@ -24340,6 +24760,9 @@
     "linkedMsrpLabel": "Advertised example MSRP",
     "linkedMsrpSource": "https://www.kia.com/us/en/offers/result?offers=3%2C2%2C1%2C4&year=All&zipCode=94103",
     "linkedMsrpCheckedOn": "2026-12-23",
-    "coverageRegionId": "bay-area-nine-counties"
+    "coverageRegionId": "bay-area-nine-counties",
+    "leasePriceUsd": 40185.0,
+    "leasePriceLabel": "Lease MSRP",
+    "leasePriceNote": "Includes destination"
   }
 ]
