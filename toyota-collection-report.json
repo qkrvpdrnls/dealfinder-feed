@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "brand": "Toyota",
   "region": "Toyota NorCal dealer region",
-  "collectedAt": "2026-12-23T21:06:48+00:00",
+  "collectedAt": "2026-12-24T06:53:26+00:00",
   "status": "updated",
   "source": "https://www.toyota.com/norcal/deals-incentives/",
   "verifiedZips": [
@@ -34,82 +34,82 @@
     {
       "zip": "94103",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94103",
-      "checkedAt": "2026-12-23T21:06:27+00:00",
+      "checkedAt": "2026-12-24T06:53:05+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "fac14128bbf2748c3d730383ba2c47c4150156fc3520d76eb19fca14ead60ac6",
+      "contentSha256": "833da64d6642a25fd1d0aef8d62977c40dba76d4e2be76eabc22616dee58c819",
       "error": null
     },
     {
       "zip": "94063",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94063",
-      "checkedAt": "2026-12-23T21:06:29+00:00",
+      "checkedAt": "2026-12-24T06:53:07+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "3d9292dc2574352d588ca4b54b67afe26c39a4169d228eae8378343be2745b3b",
+      "contentSha256": "a1f2128ea18e950d78021c39ad1feee4e3bc261e01646bad6c36f5a02227bfe6",
       "error": null
     },
     {
       "zip": "95112",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=95112",
-      "checkedAt": "2026-12-23T21:06:32+00:00",
+      "checkedAt": "2026-12-24T06:53:10+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "65bd503998056564e719d43abdfb40b2fa980cb374c22b292c76b9c46eb8b820",
+      "contentSha256": "edb043bd7d6a3f2d634f387682e898e3c7aaa144fdf64a3c58495151ae703496",
       "error": null
     },
     {
       "zip": "94601",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94601",
-      "checkedAt": "2026-12-23T21:06:35+00:00",
+      "checkedAt": "2026-12-24T06:53:12+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "a0e54ee8138b7ecc92b59bc5707fca3ccdddfe672debc96474ebc7dbca6abe6b",
+      "contentSha256": "314dbfbbec74903320786448f6fcb67dbcaacabf34cb467bce6cf7392b1e0f2c",
       "error": null
     },
     {
       "zip": "94520",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94520",
-      "checkedAt": "2026-12-23T21:06:37+00:00",
+      "checkedAt": "2026-12-24T06:53:15+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "129d826a37fbb87d7f36e5b99569fef27443b30a97df8fa168cd24a4cbdb48af",
+      "contentSha256": "dae853a96f4974d245fed6daaa76b43e542053b56347c5ce60ebde78c20581ae",
       "error": null
     },
     {
       "zip": "94901",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94901",
-      "checkedAt": "2026-12-23T21:06:40+00:00",
+      "checkedAt": "2026-12-24T06:53:17+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "34584fe63b5d96e8464c87bc46839fe4ebcd49359a5d091309a1d76787d1159f",
+      "contentSha256": "c88f9dfac96a300829412454354796217330fcced1eb3f0a6c9c143da2c64be1",
       "error": null
     },
     {
       "zip": "94559",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94559",
-      "checkedAt": "2026-12-23T21:06:42+00:00",
+      "checkedAt": "2026-12-24T06:53:20+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "c38ac2e0416ec273f18a282c268d3d5459c78de8e9c472d38e6e086be0397302",
+      "contentSha256": "408d1dba7381f717e7ba56134d47052a96f274ea0bc0848a313c6bee354d59c6",
       "error": null
     },
     {
       "zip": "94590",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=94590",
-      "checkedAt": "2026-12-23T21:06:45+00:00",
+      "checkedAt": "2026-12-24T06:53:22+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "c476b06773da2c9310bc2ff5db6d9576457ef4b3be1ee92415c1320674b050ae",
+      "contentSha256": "42d9d5a3ce90de860bf371df3a1f996af515a79cac6a8fb40fc06b91ae23edf4",
       "error": null
     },
     {
       "zip": "95401",
       "url": "https://www.toyota.com/norcal/deals-incentives/?zipcode=95401",
-      "checkedAt": "2026-12-23T21:06:47+00:00",
+      "checkedAt": "2026-12-24T06:53:25+00:00",
       "status": "parsed",
       "offerRows": 80,
-      "contentSha256": "b09b4072d1f7adf172805b714165f6e7900b5f46afd2108186325a98918c47f6",
+      "contentSha256": "0bf75a15e0945392caace21e71c3762d712097872eae0141e98bcc8f72ec20d8",
       "error": null
     }
   ],
