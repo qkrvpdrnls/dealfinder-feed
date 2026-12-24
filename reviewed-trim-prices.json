@@ -1168,5 +1168,50 @@
     "source": "https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2027-ev9-302920279.html",
     "reviewFlag": "Official base MSRP excludes destination and optional equipment.",
     "highlights": null
+  },
+  {
+    "brand": "Mazda",
+    "model": "MAZDA CX-5",
+    "modelYear": 2027,
+    "trim": "2.5 S",
+    "variant": "AWD",
+    "baseMsrpUsd": 29990,
+    "msrpLabel": "Base MSRP",
+    "rangeNote": null,
+    "namedInOffer": true,
+    "snapshotDate": "2026-12-24",
+    "source": "https://news.mazdausa.com/2026-10-26-2027-Mazda-CX-5-Pricing-and-Packaging",
+    "reviewFlag": "Official base MSRP excludes destination and optional equipment.",
+    "highlights": null
+  },
+  {
+    "brand": "Mazda",
+    "model": "MAZDA CX-5",
+    "modelYear": 2027,
+    "trim": "2.5 S Preferred",
+    "variant": "AWD",
+    "baseMsrpUsd": 34550,
+    "msrpLabel": "Base MSRP",
+    "rangeNote": null,
+    "namedInOffer": true,
+    "snapshotDate": "2026-12-24",
+    "source": "https://news.mazdausa.com/2026-10-26-2027-Mazda-CX-5-Pricing-and-Packaging",
+    "reviewFlag": "Official base MSRP excludes destination and optional equipment.",
+    "highlights": null
+  },
+  {
+    "brand": "Mazda",
+    "model": "MAZDA MX-5 MIATA",
+    "modelYear": 2027,
+    "trim": "Miata Sport",
+    "variant": "RWD",
+    "baseMsrpUsd": 30980,
+    "msrpLabel": "Base MSRP",
+    "rangeNote": null,
+    "namedInOffer": true,
+    "snapshotDate": "2026-12-24",
+    "source": "https://news.mazdausa.com/2026-12-01-2027-Mazda-MX-5-Miata-Pricing-and-Packaging",
+    "reviewFlag": "Official base MSRP excludes destination and optional equipment.",
+    "highlights": null
   }
 ]
