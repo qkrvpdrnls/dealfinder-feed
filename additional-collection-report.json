@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-23T21:07:12+00:00",
+  "collectedAt": "2026-12-24T06:56:06+00:00",
   "brands": {
     "Mazda": {
       "status": "updated",
@@ -15,14 +15,14 @@
         "94590",
         "95401"
       ],
-      "offerCount": 47,
-      "previousOfferCount": 68,
+      "offerCount": 45,
+      "previousOfferCount": 47,
       "offersWithMsrp": 0,
       "sources": [
         {
           "zip": "94103",
           "status": "parsed",
-          "offers": 30
+          "offers": 4
         },
         {
           "zip": "94063",
@@ -32,37 +32,37 @@
         {
           "zip": "95112",
           "status": "parsed",
-          "offers": 32
+          "offers": 45
         },
         {
           "zip": "94601",
           "status": "parsed",
-          "offers": 35
+          "offers": 45
         },
         {
           "zip": "94520",
           "status": "parsed",
-          "offers": 22
+          "offers": 45
         },
         {
           "zip": "94901",
           "status": "parsed",
-          "offers": 36
+          "offers": 45
         },
         {
           "zip": "94559",
           "status": "parsed",
-          "offers": 36
+          "offers": 45
         },
         {
           "zip": "94590",
           "status": "parsed",
-          "offers": 0
+          "offers": 45
         },
         {
           "zip": "95401",
           "status": "parsed",
-          "offers": 22
+          "offers": 45
         }
       ],
       "message": "Official ZIP responses parsed and rows replaced."
@@ -82,7 +82,7 @@
       ],
       "offerCount": 107,
       "previousOfferCount": 107,
-      "offersWithMsrp": 107,
+      "offersWithMsrp": 0,
       "sources": [
         {
           "zip": "94103",
@@ -146,8 +146,8 @@
         "95401"
       ],
       "offerCount": 181,
-      "previousOfferCount": 270,
-      "offersWithMsrp": 107,
+      "previousOfferCount": 181,
+      "offersWithMsrp": 0,
       "sources": [
         {
           "zip": "94103",
